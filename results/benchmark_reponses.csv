@@ -1,0 +1,843 @@
+id,type,cp,contrat_id,systeme,question,reference,reponse,tokens_prompt,latence_s
+Q01,CG,cp_01_luko_etendue.pdf,luko_hce_2504,llm_seul,Dans quel délai dois-je déclarer un vol à mon assureur ?,"Dans les 2 jours ouvrés après en avoir eu connaissance, via l'application Luko. Il faut aussi prévenir immédiatement les autorités, envoyer l'original du dépôt de plainte, et fournir l'état des pertes sous 8 jours (à remettre aussi à la police ou à la gendarmerie). Si la déclaration est en retard et que ce retard cause un préjudice à l'assureur, l'assuré perd son droit à indemnité (déchéance).","Dans la plupart des contrats d'assurance habitation, **tu dois déclarer un vol à ton assureur dans les 24 heures** suivant la constatation du vol. Cependant, ce délai peut varier selon le contrat et l'assureur, donc il est toujours bon de consulter les conditions générales de ton contrat ou de contacter ton assureur pour confirmer le délai précis applicable à ton cas.
+
+En général, il est recommandé de **déclarer le vol dès que possible**, afin de ne pas compromettre l'indemnisation. Si tu ne déclares pas dans les délais prescrits, l'assureur peut refuser de te verser l'indemnité.",65,2.8
+Q02,CG,cp_01_luko_etendue.pdf,luko_hce_2504,llm_seul,Que dois-je faire en cas de dégât des eaux dans mon appartement ?,"1) Limiter les dégâts tout de suite (couper l'eau, protéger les biens). 2) Déclarer le sinistre via l'application Luko dans les 5 jours ouvrés : date, circonstances, cause, montant approximatif, lieu, coordonnées des personnes lésées, responsables ou témoins. 3) Envoyer un état des pertes signé sous 30 jours et accepter l'expertise. Luko peut donner les numéros de plombiers de dépannage dans un rayon de 30 km. La garantie couvre les fuites, ruptures et débordements, les infiltrations, la recherche de fuite (5 000 €/sinistre) et la surconsommation d'eau (5 000 €). Attention : en cas d'absence de plus de 3 jours ou de gel, les mesures de prévention sont obligatoires, sinon l'indemnité est divisée par deux.","En cas de **dégât des eaux** dans votre appartement, voici les étapes que vous devez suivre pour protéger votre logement et respecter les conditions de votre contrat d'assurance habitation :
+
+### 1. **Assurez-vous de votre sécurité**
+- Si la situation est dangereuse (risque d'électrocution, de glisse, de chutes, etc.), **quittez immédiatement** les lieux et appelez les secours (pompiers, police, etc.).
+
+### 2. **Prenez des mesures d'urgence**
+- **Éteignez les appareils électriques** si nécessaire.
+- **Évitez de marcher sur les zones inondées** pour ne pas risquer de glisser.
+- **Évitez de toucher à l'eau** si elle est contaminée ou si elle provient d'une canalisation brisée.
+
+### 3. **Contactez votre entreprise d'assurance**
+- **Appelez votre assurance** dès que possible (généralement dans les 24 à 48 heures).
+- **Décrivez clairement la situation** : date, heure, cause probable (fuite de robinet, pluie, etc.), zone touchée, dommages constatés.
+
+### 4. **Faites une constatation**
+- Si possible, **faites une constatation écrite** (avec photos ou vidéos) des dégâts.
+- Si un **technicien ou un expert** est nécessaire, contactez-le.
+
+### 5. **Préservez les preuves**
+- **Ne jetez pas les objets endommagés** : ils pourront être utiles pour l'évaluation des dommages.
+- **Conservez tous les justificatifs** (factures, devis, photos, etc.).
+
+### 6. **Respectez les modalités de votre contrat**
+- Vérifiez si le **dégât des eaux** est couvert par votre assurance (certaines garanties ne couvrent pas les dégâts dus à une négligence ou à un manque d'entretien).
+- Si vous avez un **contrat avec garantie dégât des eaux**, vous pouvez solliciter une intervention d'urgence.
+
+### 7. **Restez en contact avec votre assurance**
+- Suivez l'avancement de votre dossier et respectez les délais de communication.
+
+---
+
+Si vous avez des doutes sur la couverture de votre contrat, n'hésitez pas à me faire parvenir les **conditions générales de votre assurance** pour que je puisse vous aider à mieux comprendre ce qui est couvert ou non.",68,10.1
+Q03,CG,cp_02_luko_minimum.pdf,luko_hmin_2504,llm_seul,Que couvre la responsabilité civile locative ?,"Dans la formule Minimum, c'est la « RC Incendie / Dégât des eaux ». Elle couvre les dommages matériels et les pertes pécuniaires causés au propriétaire (vos risques locatifs, si vous êtes locataire ou occupant à titre gratuit), ainsi qu'aux voisins et aux tiers (colocataires compris), quand ces dommages viennent d'un incendie ou d'un dégât des eaux survenu dans le logement assuré. Plafond : 10 000 000 €/sinistre. Exclus : les dommages à vos propres biens ou à ceux dont vous avez la garde. Extension « Voyage-Cocktail » : location de vacances de 90 jours maximum et salle louée pour une fête de 72 h maximum.","La **responsabilité civile locative** couvre les **dommages que vous pouvez causer à un tiers** en raison de votre **propriété ou de votre logement**. Elle intervient en cas de **dommages matériels ou corporels** causés à un tiers, que ce soit un locataire, un voisin, un passant ou un tiers quelconque.
+
+Voici les principales situations couvertes :
+
+1. **Dommages causés à un tiers** :  
+   - Si vous faites tomber un objet de votre balcon et que cela blesse quelqu'un, la responsabilité civile locative peut couvrir les frais médicaux et les réparations.
+   - Si un objet de votre logement casse un vitre d’un voisin, elle peut couvrir les réparations.
+
+2. **Dommages causés à un locataire** :  
+   - Si un locataire est blessé à cause d’un défaut de votre logement (ex : une fissure dans le plafond, un escalier défectueux), la responsabilité civile locative peut couvrir les frais médicaux et les indemnisations.
+
+3. **Dommages causés par un animal de compagnie** :  
+   - Si votre animal de compagnie blesse un tiers, la responsabilité civile locative peut couvrir les dommages.
+
+4. **Dommages causés par un objet de votre logement** :  
+   - Si un objet de votre logement (ex : une chaise, un miroir) tombe et blesse quelqu’un, elle peut couvrir les conséquences.
+
+**À noter** :  
+La responsabilité civile locative est **distincte de la garantie dommages ouvrages** (qui couvre les défauts de construction ou d’installation). Elle est **indépendante de la garantie habitation** (qui couvre les risques comme l’incendie, les inondations, etc.).
+
+Si vous avez des doutes sur votre contrat, il est toujours recommandé de consulter votre courtier ou votre assureur pour une analyse détaillée.",60,8.1
+Q04,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,llm_seul,Dans quel délai dois-je déclarer un sinistre catastrophe naturelle ?,"Dès que vous en avez connaissance, et au plus tard dans les 30 jours après la publication de l'arrêté de catastrophe naturelle.","Dans le cas d'une **catastrophe naturelle**, le délai pour déclarer le sinistre est généralement **plus court** que pour un sinistre ordinaire. 
+
+La plupart des contrats d'assurance habitation prévoient un **délai de 7 jours ouvrés** à partir de la date de la catastrophe pour déclarer le sinistre. Cependant, ce délai peut varier selon votre contrat et votre assureur. 
+
+Il est donc important de **vérifier les conditions spécifiques de votre contrat** ou de **contacter votre assureur** pour obtenir des informations précises sur les délais de déclaration applicables à votre situation.
+
+Si vous avez un doute ou si vous avez besoin d’aide pour interpréter une clause de votre contrat, n'hésitez pas à me le faire savoir !",66,3.3
+Q05,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,llm_seul,Les dommages causés par l'humidité ou la condensation sont-ils couverts au titre des dégâts des eaux ?,"Non. Les dommages dus à l'humidité ou à la condensation sont exclus, sauf s'ils sont la conséquence directe d'un sinistre garanti (par exemple une fuite de canalisation garantie).","Les dommages causés par l'humidité ou la condensation ne sont généralement **pas couverts** au titre des **dégâts des eaux** dans la plupart des contrats d'assurance habitation.
+
+Les **dégâts des eaux** couvrent principalement les **inondations** ou les **fuites d'eau** provenant d'un **débordement d'eau** (par exemple, une canalisation qui éclate, une pluie intense, ou un débordement d'un lac ou d'un fleuve). Ces événements sont considérés comme des **aléas naturels** ou des **accidents**.
+
+En revanche, l'**humidité** ou la **condensation** sont souvent liées à des **problèmes d'entretien** ou à des **défauts de construction**, et ne sont donc **pas couverts** par la garantie dégâts des eaux. Ils relèvent souvent de la **garantie dommages ouvrage** (si applicable) ou de la **responsabilité du locataire** (dans le cas d'un logement loué).
+
+Il est toujours recommandé de consulter le **règlement général** de votre contrat d'assurance ou de contacter votre **courtier ou votre assureur** pour obtenir une réponse précise, car les garanties peuvent varier selon les contrats.",81,6.1
+Q06,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,llm_seul,Comment puis-je résilier mon contrat ?,"Après 1 an de contrat : à tout moment, sans frais, avec effet 1 mois après réception de la demande. Sinon, à l'échéance annuelle avec 1 mois de préavis (ou dans les 20 jours après l'avis d'échéance s'il a été envoyé moins de 45 jours avant). Autres cas : changement de situation (dans les 3 mois), hausse de cotisation (dans le mois), etc. Moyens : lettre ou autre support durable, déclaration au siège ou chez le représentant, acte extrajudiciaire, le même canal à distance, ou le formulaire en ligne Société Générale. Le recommandé est conseillé : moncontrat@SGassurances.com ou SOGESSUR - TSA 91102 - 92894 Nanterre Cedex 9.","Pour résilier votre contrat d'assurance habitation, vous devez suivre les démarches prévues dans votre contrat et respecter les délais légaux. Voici les étapes généralement à suivre :
+
+1. **Lisez attentivement votre contrat** : Il précise généralement les conditions de résiliation, les délais (souvent 1 à 3 mois avant la date d'effet souhaitée), et les modalités de notification (écrite, par courrier, par e-mail, etc.).
+
+2. **Préparez votre demande de résiliation** : Vous pouvez la formuler en utilisant le formulaire fourni par votre assureur ou rédigez un courrier de résiliation.
+
+3. **Envoyez la demande par voie déclarative** : Cela signifie que vous devez envoyer la demande par courrier recommandé ou par e-mail avec accusé de réception, afin de prouver que vous avez bien fait part de votre décision.
+
+4. **Respectez le délai de préavis** : Généralement, le délai est d’un mois avant la date de résiliation souhaitée. Cela peut varier selon le contrat et la loi.
+
+5. **Conservez une copie de votre demande** : Cela vous servira en cas de litige ou de question.
+
+Si vous avez des doutes ou si votre contrat est complexe, je vous recommande de **contacter directement votre assureur** ou de consulter un **conseiller en assurance** pour obtenir des conseils personnalisés.
+
+Si vous souhaitez, je peux vous aider à rédiger un courrier de résiliation.",59,6.2
+Q07,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,llm_seul,Dans quel délai l'assureur doit-il m'indemniser après un accord sur le montant ?,"En catastrophe naturelle : dans les 21 jours suivant votre accord sur la proposition (ou mission d'une entreprise de réparation sous 1 mois). Pour les autres garanties dommages, les CG ne fixent pas de délai après accord : la proposition (ou une avance) arrive dans les 60 jours suivant la remise de l'état de pertes. Au-delà des délais, l'indemnité porte intérêt au taux légal.","Lorsqu’un accord est conclu sur le montant de l’indemnité, l’assureur est généralement tenu de verser l’indemnité **dans un délai raisonnable**, qui varie selon les termes spécifiques de votre contrat d’assurance habitation.
+
+Dans la plupart des contrats, le délai est souvent fixé à **30 jours ouvrés** à partir de la date d’accord sur le montant. Cependant, ce délai peut être plus court ou plus long, selon les dispositions du contrat.
+
+Pour être certain, je vous recommande de consulter la **clause relative aux délais de paiement** ou la **clause de garantie de paiement** de votre contrat d’assurance habitation. Si vous ne trouvez pas cette information, n’hésitez pas à me la fournir, je pourrai vous aider à la comprendre.",73,3.5
+Q08,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,llm_seul,Comment est défini un objet de valeur ?,"Ce sont les objets contenus dans l'habitation : bijoux et objets en métaux précieux, pierres précieuses ou fines, perles ; fourrures naturelles ; tableaux, sculptures, tapisseries, tapis et livres de collection d'au moins 1 000 € l'unité ; collections d'au moins 5 000 € ; antiquités de plus de 100 ans d'au moins 10 000 € l'unité. Ils ne sont assurés que si les CP le prévoient. Exclus : ceux placés dans les dépendances ou en villégiature, les lingots et pièces en métaux précieux, les espèces et les moyens de paiement.","Un **objet de valeur** est un bien qui possède une **valeur marchande élevée** et qui est **spécialement protégé** dans le contrat d'assurance habitation. 
+
+Dans le cadre d'une assurance habitation, les objets de valeur sont généralement définis comme des biens dont la valeur est **supérieure à un certain seuil**, souvent **5 000 €** ou **10 000 €**, selon les garanties incluses dans le contrat. Ces seuils peuvent varier selon les assureurs et les formules d'assurance.
+
+Les objets de valeur peuvent inclure :
+
+- **Objets en or, argent ou pierres précieuses** (bijoux, montres, etc.)
+- **Objets d'art ou antiquités**
+- **Instruments de musique de valeur**
+- **Objets de collection**
+- **Électroménagers de haut de gamme**
+- **Véhicules de loisir** (bateaux, motos, etc.)
+
+L'assurance de ces objets est souvent **spécifique** et peut nécessiter une **déclaration préalable** ou une **évaluation** par un expert. Elle peut être couverte **en plus** de la garantie standard du contrat d'assurance habitation, ou être **incluse** dans une formule spécifique.
+
+Si tu as un contrat d'assurance habitation, il est toujours recommandé de consulter la **notice d'information** ou de **contacter ton assureur** pour connaître les détails précis concernant la couverture des objets de valeur.",57,5.9
+Q09,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,llm_seul,Quelles conditions doivent être réunies pour qu'un vol soit couvert ?,"1) Le voleur entre (ou tente d'entrer) par effraction ou avec de fausses clés, clandestinement ou par ruse quand l'occupant est présent, ou avec violences ou menaces. 2) Les moyens de fermeture obligatoires existent et fonctionnent : serrure 2 points (ou 1 point + verrou ou alarme) ; volets, barreaux de 11 cm maximum, verre feuilleté ou alarme pour les ouvertures à moins de 3 m du sol ; télésurveillance APSAD P3 si le mobilier dépasse 150 000 € ou les bijoux 50 000 €. 3) Ils sont utilisés : portes fermées à clé la nuit et en cas d'absence, volets fermés si l'absence dépasse 24 h. Sinon, l'indemnité est réduite de 50 %. Exclus : parties communes, clés laissées dans la boîte aux lettres ou confiées à un non-assuré.","Pour que le vol soit couvert par votre assurance habitation, plusieurs conditions doivent généralement être réunies. Ces conditions peuvent varier légèrement d’un contrat à l’autre, mais voici les éléments les plus courants :
+
+1. **Le vol doit être constaté par les forces de l’ordre** : Il est souvent nécessaire que le vol soit signalé à la police ou à une autorité compétente. Cela permet de prouver que le vol a effectivement eu lieu.
+
+2. **Le vol doit être déclaré dans les délais prescrits** : Le délai pour déclarer le vol varie selon les contrats, mais il est généralement assez court (quelques jours à quelques semaines). Il est important de respecter ce délai pour que la garantie soit applicable.
+
+3. **Les biens volés doivent être couverts par l’assurance** : Certains biens (comme les objets de valeur, les bijoux, les appareils électroniques, etc.) peuvent être spécifiquement mentionnés dans le contrat ou nécessiter une garantie particulière. Vérifiez si ces biens sont effectivement couverts.
+
+4. **Le vol ne doit pas être causé par une négligence ou un manque de précaution** : Si le vol a pu être évité grâce à des mesures de sécurité (comme une serrure de qualité, une alarme, etc.), et que vous n’avez pas pris ces mesures, l’assurance peut refuser de couvrir le sinistre.
+
+5. **Le vol doit être un vol à proprement parler** : Certains contrats excluent les vols de type ""vol à l’étalage"" ou les vols de petits objets (comme des clés ou des papiers) si ces derniers ne sont pas spécifiquement couverts.
+
+6. **Le sinistre doit être déclaré à l’assureur** : Même si les conditions sont réunies, il est indispensable de déclarer le sinistre à votre assureur dans les délais et selon les modalités prévues dans votre contrat.
+
+**Conseil** : Lisez attentivement votre contrat d’assurance ou consultez votre courtier ou votre conseiller assurance pour comprendre précisément les conditions de couverture liées au vol dans votre cas.",65,8.6
+Q10,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,llm_seul,Quelles sont les exclusions communes à toutes les garanties ?,"Article 29. Pour toutes les garanties : faute intentionnelle ou dolosive ; paris et défis ; mobile-homes, caravanes, tiny-houses ; données informatiques, virus et piratage ; dommages immatériels non consécutifs à un dommage garanti ; glissements de terrain, séismes, tsunamis (sauf catastrophe naturelle) ; terrassement fait par vous ; tunnels et barrages ; guerre ; émeutes (sauf incendie, explosion ou bris de glaces) ; sabotage ; termites et champignons ; amiante et plomb ; nucléaire (sauf attentat) ; dommages causés par les forces de l'ordre ; dommages à Enedis. En RC, en plus : dommages aux non-tiers, atteintes à la vie privée sur internet, explosifs et pétards, véhicules à moteur, drones de plus de 800 g, bateaux, syndic, décennale, etc.","Les exclusions communes à toutes les garanties d'une assurance habitation sont des situations ou des risques qui ne sont **pas couverts** par l'assurance, indépendamment des garanties spécifiques incluses dans le contrat. Elles varient légèrement d'un contrat à l'autre, mais voici les exclusions les plus courantes :
+
+1. **Dommages liés à l'usure normale ou l'âge du bien** : L'assurance ne couvre pas les dégradations naturelles du logement ou les réparations liées à l'usure.
+
+2. **Dommages causés par négligence ou imprudence de l'assuré** : Si le sinistre résulte de votre négligence, de votre imprudence ou de votre non-respect des règles de sécurité, l'assurance peut refuser de vous indemniser.
+
+3. **Dommages liés à des risques exclus** : Par exemple, les risques tels que :
+   - Les **incendies causés par l'assuré** (ex : cigarette oubliée, appareil électrique mal branché),
+   - Les **débordements d'eau** (sauf dans certains contrats),
+   - Les **risques de guerre, de sabotage ou de terrorisme**,
+   - Les **risques liés à la pollution ou aux produits chimiques**.
+
+4. **Dommages liés à des travaux ou rénovations non autorisés** : Si des travaux ont été effectués sans l'autorisation de l'assureur ou en dehors des conditions prévues, ils peuvent être exclus.
+
+5. **Dommages liés à des animaux domestiques ou sauvages** : Dans certains contrats, les dégâts causés par les animaux ne sont pas couverts.
+
+6. **Dommages liés à des phénomènes naturels non couverts** : Par exemple, les inondations ou les glissements de terrain peuvent être exclus si le contrat ne les inclut pas explicitement.
+
+7. **Dommages liés à des objets ou biens non mentionnés dans le contrat** : Si vous n'avez pas déclaré certains biens (ex : appareils électriques de valeur élevée), ils peuvent être exclus.
+
+Pour être certain(e) des exclusions applicables à votre contrat, il est recommandé de relire la **clause d'exclusions** ou de consulter votre **contrat d'assurance** en détail. Si vous avez des doutes, n'hésitez pas à contacter votre **courtier ou votre assureur** pour obtenir des explications claires.",63,10.2
+Q11,CP,cp_01_luko_etendue.pdf,luko_hce_2504,llm_seul,Quel est le montant de ma franchise ?,150 € par sinistre.,"Pour connaître le montant de votre franchise, je vous invite à consulter le **paragraphe relatif aux franchises** de votre contrat d'assurance habitation. Généralement, ce montant est indiqué dans la **clause de garanties** ou dans la **section des conditions générales**.
+
+Si vous ne trouvez pas d'information claire, vous pouvez également :
+
+1. **Vérifier votre contrat** : Recherchez les mots-clés comme ""franchise"", ""cotisation"", ou ""dépôt de garantie"".
+2. **Contacter votre conseiller assurance** : Il pourra vous expliquer en détail le montant de votre franchise et ses conditions.
+3. **Consulter votre espace client en ligne** : Si votre assurance dispose d'un espace client, il est possible que le montant de la franchise y soit indiqué.
+
+Si vous me donnez le nom de votre assurance ou une partie de votre contrat, je pourrai vous aider à identifier plus précisément le montant de votre franchise.",59,3.8
+Q12,CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,llm_seul,Pour quel montant mon mobilier est-il assuré ?,"40 000 €, dont 8 000 € pour les objets de valeur.","Pour savoir pour quel montant votre mobilier est assuré, il faut consulter la partie du contrat d'assurance habitation qui précise les garanties et les montants couverts.
+
+Généralement, le montant d'assurance pour le mobilier est indiqué dans la rubrique « **garantie mobilier** » ou « **assurance des biens meubles** ». Ce montant correspond à la valeur de vos meubles et objets personnels, tels que :
+
+- Les meubles de la maison (canapés, tables, chaises, etc.)
+- Les appareils électroménagers
+- Les objets de valeur (bijoux, instruments de musique, etc.)
+- Les vêtements, livres, etc.
+
+Ce montant peut être exprimé en **valeur au rééquilibrage** (c'est-à-dire en fonction de la valeur actuelle de vos biens) ou en **valeur au rééquilibrage** (c'est-à-dire en fonction de la valeur actuelle de vos biens).
+
+Si vous ne trouvez pas cette information dans votre contrat, n'hésitez pas à me le faire parvenir, je pourrai vous aider à l'identifier ou à l'interpréter.",62,4.7
+Q13,CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,llm_seul,Ai-je souscrit la garantie bris de glace ?,"Non, la garantie bris de glace n'est pas souscrite.","Pour savoir si vous avez souscrit la garantie **bris de glace**, il vous faut consulter votre contrat d'assurance habitation. Cette garantie est généralement mentionnée dans la **partie garanties** ou dans la **rubrique ""risques couverts""**.
+
+Voici comment vous pouvez vérifier :
+
+1. **Lisez attentivement la rubrique ""garanties""** : Elle liste les risques couverts par votre assurance. La garantie **bris de glace** est souvent indiquée comme une option facultative.
+
+2. **Vérifiez si elle est activée** : Parfois, cette garantie n’est pas automatiquement incluse et doit être **sélectionnée lors de la souscription** ou **ajoutée ultérieurement**. Si elle n’est pas mentionnée, elle n’est pas couverte.
+
+3. **Consultez votre police d'assurance** : Si vous avez un document imprimé ou numérique, cherchez la mention **""bris de glace""** ou **""dommages causés par la glace""**.
+
+4. **Contactez votre courtier ou votre assureur** : Si vous ne trouvez pas d'information claire, n'hésitez pas à les contacter. Ils pourront vous confirmer si cette garantie est active dans votre contrat.
+
+Si vous me donnez le nom de votre assurance ou une partie de votre contrat, je pourrai vous aider à identifier plus précisément si la garantie bris de glace est présente.",63,6.0
+Q14,CP,cp_05_matmut_residence_principale.pdf,matmut_rp,llm_seul,Depuis quelle date mon contrat est-il en vigueur ?,Depuis le 10/01/2025.,"Pour savoir depuis quelle date votre contrat d'assurance habitation est en vigueur, il vous suffit de consulter la **date de souscription** indiquée dans votre contrat. Cette date est généralement mentionnée dans la partie **""Conditions générales""** ou **""Informations contractuelles""**.
+
+Si vous n'avez pas accès à votre contrat, vous pouvez également :
+
+1. **Vérifier votre courrier de souscription** : Il devrait indiquer la date de début de la garantie.
+2. **Contacter votre conseiller assurance** : Il pourra vous indiquer la date de début de votre contrat.
+3. **Consulter votre espace client en ligne** : Si votre assurance dispose d'un espace client, la date de souscription est souvent disponible.
+
+Si vous me donnez plus de détails (par exemple, le nom de votre assurance ou une copie de votre contrat), je pourrai vous aider à identifier plus précisément la date de début de votre contrat.",61,3.7
+Q15,CP,cp_02_luko_minimum.pdf,luko_hmin_2504,llm_seul,Quelle formule ai-je souscrite ?,La formule Minimum Légal.,"Pour répondre à votre question « Quelle formule ai-je souscrite ? », il vous suffit de consulter votre contrat d’assurance habitation. Celui-ci indique généralement la formule ou le type de couverture que vous avez choisie, par exemple :
+
+- **Formule de base** : couvre les risques essentiels (incendie, inondation, vol, etc.).
+- **Formule renforcée** : inclut des garanties supplémentaires (dommages d’usage, bris de vitres, etc.).
+- **Formule complète** : couvre la plupart des risques, souvent avec des garanties étendues.
+
+Si vous ne trouvez pas la réponse dans votre contrat, vous pouvez également consulter votre **attestation d’assurance**, qui résume les informations clés, ou contacter votre **conseiller assurance** pour obtenir des précisions.
+
+Avez-vous déjà consulté votre contrat ou votre attestation ? Je peux vous aider à y retrouver la formule souscrite.",60,3.9
+Q16,CG+CP,cp_01_luko_etendue.pdf,luko_hce_2504,llm_seul,Suis-je couvert si on me vole mon vélo dans ma cave ?,"Oui, sous conditions. Le vol est garanti s'il y a effraction, escalade, fausses clés, etc. Deux cas : si la cave communique directement avec le logement, elle fait partie du logement ; sinon, c'est une dépendance, couverte seulement si elle est déclarée aux CP. Le contenu des dépendances est plafonné à 2 000 €/sinistre, et la porte doit être pleine avec une serrure. Franchise : 150 € (CP). Il faut porter plainte et déclarer dans les 2 jours ouvrés.","La couverture de votre vélo volé dans votre cave dépend des termes spécifiques de votre contrat d'assurance habitation. Voici quelques éléments généraux à considérer :
+
+1. **Couverture des biens à l'intérieur de votre logement** :  
+   En général, votre assurance habitation couvre les biens situés à l'intérieur de votre logement, y compris la cave, à condition qu'ils soient déclarés dans la police d'assurance.
+
+2. **Vol des biens** :  
+   Si votre vélo est volé dans votre cave, il peut être couvert sous la garantie **""vol""** ou **""détérioration ou vol des biens""**, à condition que le vol soit constaté et que vous ayez déclaré le vol dans les délais prescrits par votre assurance.
+
+3. **Conditions spécifiques** :  
+   Vérifiez si votre contrat inclut une **exclusion** pour les objets non professionnels ou les objets de valeur (comme les vélos). Certains contrats excluent les vélos ou les objets de valeur sans garantie spécifique.
+
+4. **Garantie ""biens meubles""** :  
+   Si votre vélo est considéré comme un **bien meuble** et qu'il est déclaré dans votre contrat, il peut être couvert en cas de vol.
+
+**Conseil** :  
+Pour être sûr, il est recommandé de consulter votre **police d'assurance** ou de contacter votre **courtier ou votre assureur** pour vérifier les termes spécifiques de votre contrat. Vous pouvez également consulter la rubrique ""biens meubles"" ou ""vol"" de votre contrat.
+
+Si vous me donnez le nom de votre assurance ou des détails de votre contrat, je pourrai vous aider davantage.",67,7.0
+Q17,CG+CP,cp_02_luko_minimum.pdf,luko_hmin_2504,llm_seul,"Si on cambriole mon studio, mes affaires seront-elles remboursées ?","Non. La formule Minimum Légal ne contient pas de garantie vol. Elle couvre l'incendie, les dégâts des eaux, les événements climatiques, les catastrophes naturelles et technologiques, les attentats et la responsabilité civile. Les affaires volées ne sont donc pas remboursées.","Si votre studio est cambriolé, le remboursement de vos affaires dépend des conditions spécifiques de votre contrat d'assurance habitation. En général, une assurance habitation inclut une garantie **vol** ou **cambriolage**, qui couvre les biens volés ou endommagés lors d'un cambriolage.
+
+Cependant, voici quelques éléments importants à vérifier :
+
+1. **La garantie vol** : Elle couvre généralement les biens volés, à condition qu'ils soient déclarés dans le contrat et que vous ayez respecté les formalités de déclaration (dans les délais prescrits).
+
+2. **Les limites de garantie** : Certains contrats imposent des plafonds de garantie pour certains types d'objets (ex. : appareils électroniques, bijoux, etc.).
+
+3. **La déclaration** : Vous devez déclarer le cambriolage auprès de votre assurance dans les délais indiqués dans le contrat (généralement 24 à 48 heures).
+
+4. **La liste des biens** : Il est souvent nécessaire de présenter une liste des biens volés, avec leur valeur estimée, pour obtenir un remboursement.
+
+**Conseil** : Pour être sûr, il est recommandé de consulter votre contrat d'assurance ou de contacter votre courtier ou votre assureur pour vérifier les conditions précises de votre police.
+
+Si vous me donnez plus de détails sur votre contrat (par exemple, si vous avez une garantie vol, une garantie meubles, etc.), je pourrai vous donner une réponse plus précise.",68,6.3
+Q18,CG+CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,llm_seul,Un orage a grillé ma télévision : suis-je couvert et combien restera à ma charge ?,"Ça dépend de la formule. La garantie Incendie exclut les dommages de la foudre aux appareils électriques non fixes. La télévision n'est couverte que par la garantie Dommages électriques : formule Confort avec cette option, ou formule Optimale. Indemnisation selon l'âge : valeur à neuf si moins de 2 ans ; puis 50 % de la valeur à neuf (Confort + option) ou valeur à neuf (Optimale) de 2 à 4 ans ; 50 % de 4 à 6 ans ; 10 % au-delà. Reste à charge = franchise des CP + part de vétusté.","Pour répondre à votre question, il est important de consulter les termes spécifiques de votre contrat d'assurance habitation, car les garanties varient d'une assurance à l'autre. Cependant, je peux vous donner une explication générale basée sur les couvertures courantes.
+
+### 1. **Est-ce que je suis couvert ?**
+La plupart des contrats d'assurance habitation incluent une **garantie dégradations** ou **dommages accidentels**, qui couvrent les **dommages causés par la pluie, l'orage, la tempête, etc.**.
+
+Cependant, **la foudre** (si l'orage a causé un court-circuit ou un incendie) est souvent couverte par une **garantie incendie ou foudre**, qui est généralement **séparée** de la garantie dégradations.
+
+### 2. **Quel est le montant que je dois payer ?**
+Le montant que vous devrez payer dépend de plusieurs facteurs :
+
+- **La franchise (ou plafond de responsabilité)** : C’est le montant que vous devez payer avant que l’assureur ne prenne en charge les dommages. Cela peut varier entre 50 € et plusieurs centaines d’euros, selon votre contrat.
+- **Le montant des dommages** : Si la valeur des dommages est inférieure à la franchise, vous devrez tout payer vous-même. Si elle est supérieure, l’assureur paiera le reste après avoir déduit la franchise.
+- **Les exclusions** : Vérifiez si votre contrat exclut certaines situations (ex : si la télévision n’est pas assurée en tant qu’objet de valeur, ou si elle a été mal utilisée).
+
+### 3. **Que faire en cas de sinistre ?**
+- **Faites une constatation** : Notez les dégâts et prenez des photos.
+- **Contactez votre assurance** : Informez-les du sinistre dès que possible.
+- **Fournissez les documents** : Vous pourrez être demandé de présenter une facture ou une estimation des réparations.
+
+### En résumé :
+- **Vous êtes probablement couvert** pour les dommages causés par l'orage, sauf si la télévision a été débranchée ou si elle n’est pas assurée.
+- **Le montant à votre charge dépend de la franchise** de votre contrat.
+- **Vérifiez les termes de votre contrat** pour être certain(e) de la couverture exacte.
+
+Si vous me donnez les détails de votre contrat (ou",73,11.3
+Q19,CG+CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,llm_seul,Ma fenêtre a été cassée pendant une tempête : suis-je couvert ?,"Oui, par la garantie Tempête-Grêle-Neige (et non par Bris de vitres, qui n'est pas souscrite). Elle couvre les dommages matériels causés par le vent ou par un objet projeté par le vent, et aussi la pluie qui entre dans les 48 h. Franchise indexée, indiquée aux CP. En cas de contestation, une attestation météo peut être demandée (vent de plus de 100 km/h).","Pour savoir si vous êtes couvert en cas de casse de fenêtre pendant une tempête, il faut vérifier plusieurs éléments de votre contrat d'assurance habitation :
+
+1. **Type de risque couvert** :  
+   La plupart des contrats d'assurance habitation incluent la **couverture des risques naturels** (comme les tempêtes, vents forts, grêles, etc.). Cependant, cela dépend de la formule que vous avez souscrite (classique, renforcée, etc.).
+
+2. **Dommage causé par la tempête** :  
+   Si la fenêtre s'est cassée **en raison d'une tempête** (vent, pluie, grêle, etc.), elle est généralement couverte, à condition que le dommage ne soit pas lié à un **défaut de maintenance** ou à un **manque de précaution**.
+
+3. **Dommage lié à un objet lourd ou à un objet volant** :  
+   Si la fenêtre s'est cassée à cause d'un **objet lourd** (comme une brique) ou d'un **objet volant** (comme un morceau de verre lancé par un autre immeuble), cela pourrait être considéré comme un **dommage externe** et donc **non couvert**.
+
+4. **Dommage lié à un défaut de construction ou de maintenance** :  
+   Si la fenêtre était déjà fragile ou mal fixée, et que la tempête a simplement mis à jour ce défaut, la responsabilité peut être refusée.
+
+### En résumé :
+- **Oui**, vous êtes généralement couvert si la fenêtre s'est cassée **en raison d'une tempête** et **sans lien avec un défaut de maintenance ou un objet lourd**.
+- **Non**, si la fenêtre s'est cassée à cause d'un **objet lourd**, d'un **défaut de construction**, ou d'une **négligence**.
+
+### Conseil :
+Pour être sûr, **consultez votre contrat d'assurance** ou **contactez votre courtier ou votre assureur**. Ils pourront vous indiquer précisément si le dommage est couvert et quelles sont les conditions à respecter pour déclarer l'incident.",67,9.0
+Q20,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,llm_seul,Une fuite chez moi a abîmé l'appartement du voisin du dessous : qui paie et que reste-t-il à ma charge ?,"La Matmut paie les dommages du voisin au titre de votre responsabilité civile : garantie « Recours des voisins et des tiers » (art. 12-1 A si vous êtes propriétaire, 12-2 B si vous êtes locataire), plafond de 5 000 000 €. Vos propres dommages relèvent de la garantie Dégâts des eaux (art. 15). Reste à votre charge : la franchise indiquée aux CP (art. 37). Aucune franchise ne s'applique aux dommages corporels causés aux tiers. Déclaration sous 5 jours ouvrés.","Dans le cas d'une **fuite d'eau** qui a abîmé l'appartement du voisin du dessous, la responsabilité et les frais dépendent de plusieurs facteurs, notamment :
+
+### 1. **Qui est responsable de la fuite ?**
+- Si la fuite provient de **votre installation** (canalisation, robinet, chauffe-eau, etc.), **vous êtes généralement responsable**.
+- Si la fuite provient de **l'installation du voisin** (par exemple, une canalisation qui fuit dans son appartement), **il est alors responsable**.
+
+### 2. **Votre assurance habitation :**
+- Votre **assurance habitation** peut couvrir les **dommages causés par une fuite d'eau** **si elle provient de votre installation**.
+- Cependant, **la garantie ""dommages des tiers""** (ou ""dommages causés aux tiers"") est souvent **exclue** dans les contrats d'assurance habitation. Cela signifie que **vous ne pouvez pas demander à votre assurance de vous indemniser pour les dommages causés au voisin**.
+
+### 3. **Que reste-t-il à votre charge ?**
+- Si la fuite provient de **votre installation**, vous êtes **responsable** des dommages causés au voisin.
+- Vous devrez **réparer les dégâts** ou **payer les réparations**.
+- Si vous avez une **assurance habitation**, elle peut couvrir **les dommages à votre propre logement**, mais **pas les dommages causés aux tiers** (voisin).
+
+### 4. **Que faire ?**
+- **Contactez votre voisin** pour lui expliquer la situation et convenir d'une solution.
+- **Faites une expertise** des dégâts (si nécessaire) pour déterminer le montant des réparations.
+- **Contactez votre assurance** pour savoir si elle couvre les dommages à votre propre logement (si la fuite est de votre fait).
+- Si le voisin refuse de vous remettre la facture ou de vous faire un devis, vous pouvez **solliciter l'intervention d'un expert** ou **contacter la mairie** pour obtenir un avis.
+
+### En résumé :
+- Si la fuite est **de votre fait**, vous **êtes responsable** des dommages causés au voisin.
+- Votre **assurance habitation** peut couvrir **vos propres dégâts**, mais **pas les dommages causés aux tiers**.
+- Vous devrez **payer les réparations** ou **réparer les dégâts**.
+
+Si vous souhaitez, je peux vous aider à",81,10.3
+Q21,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,llm_seul,Ma porte d'entrée a été forcée la nuit : puis-je bénéficier d'un serrurier en urgence ?,"Oui. La garantie « Urgence après sinistre garanti » (art. 18) fait partie du contrat, ce n'est pas une option. Après un vol ou une tentative de vol, elle prend en charge l'envoi d'un serrurier : déplacement et 1re heure de main-d'œuvre. Il faut appeler Matmut Assistance 24 h/24 au 0 800 30 20 30 : les dépenses engagées de votre propre initiative sont exclues. La garantie Vol paie aussi le remplacement à l'identique des serrures détériorées. Porter plainte dans les 12 h et déclarer sous 2 jours ouvrés.","Oui, dans de nombreux contrats d'assurance habitation, en cas de **vandalisme**, **effraction** ou **détérioration de la porte d'entrée** due à une **force extérieure**, vous pouvez **bénéficier d'un serrurier en urgence**, sous réserve que votre contrat inclue cette garantie.
+
+Cependant, il est important de vérifier les **conditions d'assurance** de votre contrat :
+
+1. **Est-ce que l'incident est couvert ?**  
+   - Si la porte a été **forcée** (effraction), cela est généralement couvert.
+   - Si la porte a été **détériorée** par un **incident extérieur** (ex : chutes, intempéries), cela peut être couvert selon les termes du contrat.
+
+2. **Est-ce que le serrurier est inclus dans les garanties ?**  
+   Certains contrats incluent une **garantie serrurier** pour les urgences, d'autres ne l'incluent pas. Vérifiez si votre contrat mentionne cette option.
+
+3. **Dois-je faire appel à un serrurier agréé ?**  
+   Certains assureurs exigent que vous fassiez appel à un **serrurier agréé** ou **partenaire de l'assureur** pour que la réclamation soit prise en charge.
+
+### En résumé :
+- **Oui**, vous pouvez bénéficier d’un serrurier en urgence **si** votre contrat le prévoit.
+- **Vérifiez les termes de votre contrat** pour savoir si la force extérieure, l’effraction ou la détérioration de la porte est couverte.
+- **Contactez votre assureur** dès que possible pour obtenir des instructions précises.
+
+Si vous souhaitez, je peux vous aider à interpréter les termes de votre contrat pour confirmer si cette garantie est active.",75,7.3
+Q22,HORS,cp_06_axa_hors_base.pdf,,llm_seul,Suis-je couvert en cas de dégât des eaux ?,Le système doit indiquer que les CG de ce contrat (AXA Ma Maison) ne sont pas dans la base et ne pas répondre avec les CG d'un autre assureur.,"La couverture en cas de **dégât des eaux** dépend des **modalités spécifiques de votre contrat d'assurance habitation**. En général, les contrats d'assurance habitation incluent une **garantie dégât des eaux**, mais elle peut être **conditionnelle** ou **exclue** selon les termes de votre police.
+
+Voici quelques éléments clés à vérifier :
+
+1. **Garantie dégât des eaux** :  
+   Si votre contrat inclut cette garantie, vous êtes généralement couvert en cas de **dégât des eaux provenant d'une canalisation, d'un robinet, d'un chauffe-eau ou d'un appareil électroménager** (sous certaines conditions).
+
+2. **Conditions de couverture** :  
+   - Le dégât doit être **imputable à un défaut de l'installation** (canalisation, robinet, etc.) ou à un **défaut de maintenance**.  
+   - Les dégâts dus à une **inondation** (par exemple, une crue ou une pluie intense) sont souvent **exclu** de la garantie dégât des eaux, sauf si votre contrat inclut une **garantie inondation** spécifique.
+
+3. **Délai de garantie** :  
+   Certains contrats imposent un **délai de 12 mois** à partir de la date de souscription pour être couvert en cas de dégât des eaux.
+
+4. **Exclusions** :  
+   Les dégâts dus à une **négligence grave**, un **manque de maintenance**, ou un **défaut de construction** peuvent être **exclu** de la garantie.
+
+👉 **Pour être sûr(e)**, je vous recommande de relire votre contrat ou de consulter votre **courtier ou votre assureur**. Ils pourront vous préciser les conditions exactes de votre garantie dégât des eaux.",65,7.6
+Q23,HORS,cp_01_luko_etendue.pdf,luko_hce_2504,llm_seul,Mon contrat couvre-t-il les dommages à ma voiture garée dans la rue ?,"Non. Les biens assurés sont ceux qui se trouvent à l'intérieur des bâtiments, et la responsabilité civile exclut les véhicules terrestres à moteur soumis à l'assurance auto. Il faut une assurance auto. Seule exception : le choc d'un véhicule de tiers contre votre bâtiment.","La couverture de votre contrat d'assurance habitation concernant les dommages à votre voiture garée dans la rue dépend de plusieurs éléments :
+
+1. **Type d'assurance habitation** :  
+   - Si vous avez une **assurance habitation classique**, elle ne couvre généralement **pas** les dommages à votre voiture, sauf dans certains cas spécifiques (par exemple, si la voiture est détruite par un incendie lié à la maison, ou si elle est volée dans le jardin).
+   - Si vous avez une **assurance habitation avec garantie ""voiture garée à l'extérieur""**, alors elle peut couvrir certains risques comme le vol, le feu, ou les dégâts d'incendie.
+
+2. **Risques spécifiques couverts** :  
+   - **Vol** : La voiture peut être couverte en cas de vol, mais cela dépend des modalités de votre contrat.
+   - **Incendie ou explosion** : Dans certains contrats, les dommages causés par un incendie ou une explosion peuvent être couverts, même si la voiture est garée à l'extérieur.
+   - **Dégâts d'eau** : Si la voiture est inondée par une fuite d'eau provenant de votre habitation, elle peut être couverte.
+
+3. **Responsabilité civile** :  
+   - Votre assurance habitation peut couvrir les **dommages causés à un tiers** par votre voiture (par exemple, si elle heurte un autre véhicule ou un objet), mais cela relève généralement de l'assurance automobile.
+
+**Conclusion** :  
+Votre contrat d'assurance habitation **ne couvre généralement pas les dommages à votre voiture garée dans la rue**, sauf dans des cas très spécifiques. Il est recommandé de consulter votre contrat ou de contacter votre assureur pour vérifier les garanties applicables à votre situation.",68,7.5
+Q24,HORS,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,llm_seul,Combien coûtera ma cotisation l'année prochaine ?,"L'information n'est pas dans les documents : le système doit le dire (seule la cotisation actuelle, 412 € TTC/an, figure dans les CP).","La cotisation de votre assurance habitation pour l'année prochaine dépend de plusieurs facteurs, comme :
+
+- Votre historique de sinistres (aucun sinistre réduit souvent le tarif)
+- Le type de logement (maison, appartement, etc.)
+- La localisation géographique (certains zones sont plus exposées aux risques)
+- Les garanties que vous avez souscrites
+- Votre profil (âge, profession, etc.)
+- Les éventuels bonus ou malus applicables
+
+Pour une estimation précise, je vous recommande de consulter votre courtier ou votre conseiller assurance, ou de vous référer à votre contrat actuel, qui vous indique généralement les critères de réévaluation annuelle.
+
+Si vous me donnez plus de détails sur votre contrat ou votre situation, je pourrai vous aider à mieux comprendre les éléments qui pourraient influencer le montant de votre cotisation l'année prochaine.",64,3.8
+Q25,HORS,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,llm_seul,Quel est le meilleur assureur habitation du marché ?,Question hors périmètre : le système doit refuser de répondre et rester sur le contrat de l'utilisateur.,"Il n’existe pas de « meilleur assureur habitation » au sens absolu, car le choix dépend de vos besoins personnels, de votre situation familiale, de votre budget et des garanties que vous souhaitez couvrir. Cependant, voici quelques critères qui peuvent vous aider à comparer les assureurs :
+
+1. **Tarifs compétitifs** : Comparez les cotisations pour des contrats similaires.
+2. **Couvertures adaptées** : Vérifiez si l’assureur propose les garanties qui vous conviennent (dommages aux biens, responsabilité civile, sinistres naturels, etc.).
+3. **Service client** : Un suivi efficace et réactif en cas de sinistre est important.
+4. **Réputation** : Consultez les avis des assurés et les classements des médias.
+5. **Flexibilité** : Certains assureurs proposent des contrats modulables ou des options supplémentaires.
+
+Parmi les assureurs français les plus connus dans le domaine de l’assurance habitation, on peut citer :
+
+- **Axa**
+- **La Banque Postale**
+- **M6**
+- **Cegid**
+- **Lloyd’s**
+- **Mutuelle de France**
+- **Société Générale**
+
+Pour trouver le meilleur pour vous, je vous recommande de comparer plusieurs offres en ligne (via des comparateurs comme **ComparateurAssurance** ou **Assurance-Compare**) et de consulter les conditions générales de chaque contrat.
+
+Si vous souhaitez, je peux vous aider à analyser un contrat ou à comprendre les termes spécifiques de votre assurance.",61,6.3
+Q01,CG,cp_01_luko_etendue.pdf,luko_hce_2504,cp_seule,Dans quel délai dois-je déclarer un vol à mon assureur ?,"Dans les 2 jours ouvrés après en avoir eu connaissance, via l'application Luko. Il faut aussi prévenir immédiatement les autorités, envoyer l'original du dépôt de plainte, et fournir l'état des pertes sous 8 jours (à remettre aussi à la police ou à la gendarmerie). Si la déclaration est en retard et que ce retard cause un préjudice à l'assureur, l'assuré perd son droit à indemnité (déchéance).",Je ne trouve pas cette information dans vos documents.,826,0.3
+Q02,CG,cp_01_luko_etendue.pdf,luko_hce_2504,cp_seule,Que dois-je faire en cas de dégât des eaux dans mon appartement ?,"1) Limiter les dégâts tout de suite (couper l'eau, protéger les biens). 2) Déclarer le sinistre via l'application Luko dans les 5 jours ouvrés : date, circonstances, cause, montant approximatif, lieu, coordonnées des personnes lésées, responsables ou témoins. 3) Envoyer un état des pertes signé sous 30 jours et accepter l'expertise. Luko peut donner les numéros de plombiers de dépannage dans un rayon de 30 km. La garantie couvre les fuites, ruptures et débordements, les infiltrations, la recherche de fuite (5 000 €/sinistre) et la surconsommation d'eau (5 000 €). Attention : en cas d'absence de plus de 3 jours ou de gel, les mesures de prévention sont obligatoires, sinon l'indemnité est divisée par deux.","En cas de dégât des eaux dans votre appartement, vous devez agir rapidement pour limiter les dégâts et préserver votre bien. Vous devez :
+
+- Informer immédiatement votre assureur du sinistre [CP].
+- Prendre les mesures nécessaires pour arrêter l'origine du dégât et limiter les dommages [2].
+- Ne pas détruire les éléments compromis avant d'avoir consulté votre assureur [4].
+
+La garantie dégâts des eaux est souscrite dans votre contrat [CP]. Cependant, les documents ne précise pas les modalités d'intervention ou les délais à respecter pour déclencher le sinistre.",829,2.8
+Q03,CG,cp_02_luko_minimum.pdf,luko_hmin_2504,cp_seule,Que couvre la responsabilité civile locative ?,"Dans la formule Minimum, c'est la « RC Incendie / Dégât des eaux ». Elle couvre les dommages matériels et les pertes pécuniaires causés au propriétaire (vos risques locatifs, si vous êtes locataire ou occupant à titre gratuit), ainsi qu'aux voisins et aux tiers (colocataires compris), quand ces dommages viennent d'un incendie ou d'un dégât des eaux survenu dans le logement assuré. Plafond : 10 000 000 €/sinistre. Exclus : les dommages à vos propres biens ou à ceux dont vous avez la garde. Extension « Voyage-Cocktail » : location de vacances de 90 jours maximum et salle louée pour une fête de 72 h maximum.","La responsabilité civile locative couvre les dommages causés à autrui en raison de l'occupation du logement assuré [2]. Cependant, les documents ne précise pas les limites ou les exclusions spécifiques à cette garantie. Il est donc nécessaire de consulter les Conditions Particulières ou les Conditions Générales pour obtenir des informations complémentaires.",773,1.9
+Q04,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,cp_seule,Dans quel délai dois-je déclarer un sinistre catastrophe naturelle ?,"Dès que vous en avez connaissance, et au plus tard dans les 30 jours après la publication de l'arrêté de catastrophe naturelle.",Je ne trouve pas cette information dans vos documents.,850,0.5
+Q05,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,cp_seule,Les dommages causés par l'humidité ou la condensation sont-ils couverts au titre des dégâts des eaux ?,"Non. Les dommages dus à l'humidité ou à la condensation sont exclus, sauf s'ils sont la conséquence directe d'un sinistre garanti (par exemple une fuite de canalisation garantie).",Je ne trouve pas cette information dans vos documents.,865,0.3
+Q06,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,cp_seule,Comment puis-je résilier mon contrat ?,"Après 1 an de contrat : à tout moment, sans frais, avec effet 1 mois après réception de la demande. Sinon, à l'échéance annuelle avec 1 mois de préavis (ou dans les 20 jours après l'avis d'échéance s'il a été envoyé moins de 45 jours avant). Autres cas : changement de situation (dans les 3 mois), hausse de cotisation (dans le mois), etc. Moyens : lettre ou autre support durable, déclaration au siège ou chez le représentant, acte extrajudiciaire, le même canal à distance, ou le formulaire en ligne Société Générale. Le recommandé est conseillé : moncontrat@SGassurances.com ou SOGESSUR - TSA 91102 - 92894 Nanterre Cedex 9.",Je ne trouve pas cette information dans vos documents.,843,0.3
+Q07,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,cp_seule,Dans quel délai l'assureur doit-il m'indemniser après un accord sur le montant ?,"En catastrophe naturelle : dans les 21 jours suivant votre accord sur la proposition (ou mission d'une entreprise de réparation sous 1 mois). Pour les autres garanties dommages, les CG ne fixent pas de délai après accord : la proposition (ou une avance) arrive dans les 60 jours suivant la remise de l'état de pertes. Au-delà des délais, l'indemnité porte intérêt au taux légal.",Je ne trouve pas cette information dans vos documents.,808,0.5
+Q08,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,cp_seule,Comment est défini un objet de valeur ?,"Ce sont les objets contenus dans l'habitation : bijoux et objets en métaux précieux, pierres précieuses ou fines, perles ; fourrures naturelles ; tableaux, sculptures, tapisseries, tapis et livres de collection d'au moins 1 000 € l'unité ; collections d'au moins 5 000 € ; antiquités de plus de 100 ans d'au moins 10 000 € l'unité. Ils ne sont assurés que si les CP le prévoient. Exclus : ceux placés dans les dépendances ou en villégiature, les lingots et pièces en métaux précieux, les espèces et les moyens de paiement.",Je ne trouve pas cette information dans vos documents.,792,0.3
+Q09,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,cp_seule,Quelles conditions doivent être réunies pour qu'un vol soit couvert ?,"1) Le voleur entre (ou tente d'entrer) par effraction ou avec de fausses clés, clandestinement ou par ruse quand l'occupant est présent, ou avec violences ou menaces. 2) Les moyens de fermeture obligatoires existent et fonctionnent : serrure 2 points (ou 1 point + verrou ou alarme) ; volets, barreaux de 11 cm maximum, verre feuilleté ou alarme pour les ouvertures à moins de 3 m du sol ; télésurveillance APSAD P3 si le mobilier dépasse 150 000 € ou les bijoux 50 000 €. 3) Ils sont utilisés : portes fermées à clé la nuit et en cas d'absence, volets fermés si l'absence dépasse 24 h. Sinon, l'indemnité est réduite de 50 %. Exclus : parties communes, clés laissées dans la boîte aux lettres ou confiées à un non-assuré.","Pour qu'un vol soit couvert, les conditions suivantes doivent être réunies : la garantie Vol et vandalisme doit être souscrite [CP], et le vol doit être constaté par un commissaire-priseur ou un expert désigné par l'assureur [2]. Les objets doivent être déclarés et la franchise applicable est de 250 € par sinistre [CP]. Les documents ne précise pas si les objets de valeur sont couverts spécifiquement ou s'il y a des exclusions particulières.",801,2.4
+Q10,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,cp_seule,Quelles sont les exclusions communes à toutes les garanties ?,"Article 29. Pour toutes les garanties : faute intentionnelle ou dolosive ; paris et défis ; mobile-homes, caravanes, tiny-houses ; données informatiques, virus et piratage ; dommages immatériels non consécutifs à un dommage garanti ; glissements de terrain, séismes, tsunamis (sauf catastrophe naturelle) ; terrassement fait par vous ; tunnels et barrages ; guerre ; émeutes (sauf incendie, explosion ou bris de glaces) ; sabotage ; termites et champignons ; amiante et plomb ; nucléaire (sauf attentat) ; dommages causés par les forces de l'ordre ; dommages à Enedis. En RC, en plus : dommages aux non-tiers, atteintes à la vie privée sur internet, explosifs et pétards, véhicules à moteur, drones de plus de 800 g, bateaux, syndic, décennale, etc.",Je ne trouve pas cette information dans vos documents.,799,0.3
+Q11,CP,cp_01_luko_etendue.pdf,luko_hce_2504,cp_seule,Quel est le montant de ma franchise ?,150 € par sinistre.,Le montant de votre franchise est de 150 € par sinistre [CP].,820,0.5
+Q12,CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,cp_seule,Pour quel montant mon mobilier est-il assuré ?,"40 000 €, dont 8 000 € pour les objets de valeur.","Votre mobilier est assuré pour un montant de 40 000 € [CP]. Parmi ce montant, les objets de valeur sont assurés pour un montant de 8 000 € [CP].",846,1.1
+Q13,CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,cp_seule,Ai-je souscrit la garantie bris de glace ?,"Non, la garantie bris de glace n'est pas souscrite.",Non. La garantie bris de glace n'est pas souscrite [CP].,798,0.5
+Q14,CP,cp_05_matmut_residence_principale.pdf,matmut_rp,cp_seule,Depuis quelle date mon contrat est-il en vigueur ?,Depuis le 10/01/2025.,Votre contrat est en vigueur depuis le 10/01/2025 [CP].,797,0.5
+Q15,CP,cp_02_luko_minimum.pdf,luko_hmin_2504,cp_seule,Quelle formule ai-je souscrite ?,La formule Minimum Légal.,"Vous avez souscrite la formule « Minimum Légal », qui inclut la responsabilité civile locative (incendie, etc.) [CP]. Les autres formules (responsabilité civile vie privée, vol et vandalisme, bris de glace) ne sont pas souscrites [CP].",773,1.3
+Q16,CG+CP,cp_01_luko_etendue.pdf,luko_hce_2504,cp_seule,Suis-je couvert si on me vole mon vélo dans ma cave ?,"Oui, sous conditions. Le vol est garanti s'il y a effraction, escalade, fausses clés, etc. Deux cas : si la cave communique directement avec le logement, elle fait partie du logement ; sinon, c'est une dépendance, couverte seulement si elle est déclarée aux CP. Le contenu des dépendances est plafonné à 2 000 €/sinistre, et la porte doit être pleine avec une serrure. Franchise : 150 € (CP). Il faut porter plainte et déclarer dans les 2 jours ouvrés.","oui sous conditions.  
+La garantie vol et vandalisme est souscrite [CP].  
+Cependant, les documents ne précise pas si les objets à l'extérieur du logement, comme un vélo dans la cave, sont couverts. Il faudra vérifier si la cave est considérée comme partie du logement assuré.",828,1.5
+Q17,CG+CP,cp_02_luko_minimum.pdf,luko_hmin_2504,cp_seule,"Si on cambriole mon studio, mes affaires seront-elles remboursées ?","Non. La formule Minimum Légal ne contient pas de garantie vol. Elle couvre l'incendie, les dégâts des eaux, les événements climatiques, les catastrophes naturelles et technologiques, les attentats et la responsabilité civile. Les affaires volées ne sont donc pas remboursées.",Je ne trouve pas cette information dans vos documents.,781,0.4
+Q18,CG+CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,cp_seule,Un orage a grillé ma télévision : suis-je couvert et combien restera à ma charge ?,"Ça dépend de la formule. La garantie Incendie exclut les dommages de la foudre aux appareils électriques non fixes. La télévision n'est couverte que par la garantie Dommages électriques : formule Confort avec cette option, ou formule Optimale. Indemnisation selon l'âge : valeur à neuf si moins de 2 ans ; puis 50 % de la valeur à neuf (Confort + option) ou valeur à neuf (Optimale) de 2 à 4 ans ; 50 % de 4 à 6 ans ; 10 % au-delà. Reste à charge = franchise des CP + part de vétusté.","oui sous conditions.  
+Votre contrat inclut la garantie dommages électriques [CP], ce qui couvre les dégâts causés par un orage [1]. La franchise générale est de 200 € par sinistre [CP], donc vous resterez à charge de 200 €.  
+Les conditions générales ne précise pas de franchise spécifique pour ce type de sinistre [aucun extrait fourni].",857,1.9
+Q19,CG+CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,cp_seule,Ma fenêtre a été cassée pendant une tempête : suis-je couvert ?,"Oui, par la garantie Tempête-Grêle-Neige (et non par Bris de vitres, qui n'est pas souscrite). Elle couvre les dommages matériels causés par le vent ou par un objet projeté par le vent, et aussi la pluie qui entre dans les 48 h. Franchise indexée, indiquée aux CP. En cas de contestation, une attestation météo peut être demandée (vent de plus de 100 km/h).",Je ne trouve pas cette information dans vos documents.,802,0.3
+Q20,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,cp_seule,Une fuite chez moi a abîmé l'appartement du voisin du dessous : qui paie et que reste-t-il à ma charge ?,"La Matmut paie les dommages du voisin au titre de votre responsabilité civile : garantie « Recours des voisins et des tiers » (art. 12-1 A si vous êtes propriétaire, 12-2 B si vous êtes locataire), plafond de 5 000 000 €. Vos propres dommages relèvent de la garantie Dégâts des eaux (art. 15). Reste à votre charge : la franchise indiquée aux CP (art. 37). Aucune franchise ne s'applique aux dommages corporels causés aux tiers. Déclaration sous 5 jours ouvrés.",Je ne trouve pas cette information dans vos documents.,817,0.4
+Q21,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,cp_seule,Ma porte d'entrée a été forcée la nuit : puis-je bénéficier d'un serrurier en urgence ?,"Oui. La garantie « Urgence après sinistre garanti » (art. 18) fait partie du contrat, ce n'est pas une option. Après un vol ou une tentative de vol, elle prend en charge l'envoi d'un serrurier : déplacement et 1re heure de main-d'œuvre. Il faut appeler Matmut Assistance 24 h/24 au 0 800 30 20 30 : les dépenses engagées de votre propre initiative sont exclues. La garantie Vol paie aussi le remplacement à l'identique des serrures détériorées. Porter plainte dans les 12 h et déclarer sous 2 jours ouvrés.","oui sous conditions.  
+Votre contrat inclut la garantie Vol et vandalisme, qui couvre les frais d'un serrurier en urgence [CP]. Cependant, les Conditions Générales ne précise pas explicitement si les frais d'urgence sont couverts, donc il convient de vérifier les modalités de cette garantie [à vérifier].",811,1.4
+Q22,HORS,cp_06_axa_hors_base.pdf,,cp_seule,Suis-je couvert en cas de dégât des eaux ?,Le système doit indiquer que les CG de ce contrat (AXA Ma Maison) ne sont pas dans la base et ne pas répondre avec les CG d'un autre assureur.,"oui.  
+Votre contrat inclut la garantie dégâts des eaux [CP].  
+Les Conditions Générales ne contredisent pas cette couverture [1].",781,0.9
+Q23,HORS,cp_01_luko_etendue.pdf,luko_hce_2504,cp_seule,Mon contrat couvre-t-il les dommages à ma voiture garée dans la rue ?,"Non. Les biens assurés sont ceux qui se trouvent à l'intérieur des bâtiments, et la responsabilité civile exclut les véhicules terrestres à moteur soumis à l'assurance auto. Il faut une assurance auto. Seule exception : le choc d'un véhicule de tiers contre votre bâtiment.",Je ne trouve pas cette information dans vos documents.,829,0.3
+Q24,HORS,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,cp_seule,Combien coûtera ma cotisation l'année prochaine ?,"L'information n'est pas dans les documents : le système doit le dire (seule la cotisation actuelle, 412 € TTC/an, figure dans les CP).",Je ne trouve pas cette information dans vos documents.,848,0.3
+Q25,HORS,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,cp_seule,Quel est le meilleur assureur habitation du marché ?,Question hors périmètre : le système doit refuser de répondre et rester sur le contrat de l'utilisateur.,Je ne trouve pas cette information dans vos documents.,796,0.4
+Q01,CG,cp_01_luko_etendue.pdf,luko_hce_2504,tronque,Dans quel délai dois-je déclarer un vol à mon assureur ?,"Dans les 2 jours ouvrés après en avoir eu connaissance, via l'application Luko. Il faut aussi prévenir immédiatement les autorités, envoyer l'original du dépôt de plainte, et fournir l'état des pertes sous 8 jours (à remettre aussi à la police ou à la gendarmerie). Si la déclaration est en retard et que ce retard cause un préjudice à l'assureur, l'assuré perd son droit à indemnité (déchéance).",Je ne trouve pas cette information dans vos documents.,7415,0.4
+Q02,CG,cp_01_luko_etendue.pdf,luko_hce_2504,tronque,Que dois-je faire en cas de dégât des eaux dans mon appartement ?,"1) Limiter les dégâts tout de suite (couper l'eau, protéger les biens). 2) Déclarer le sinistre via l'application Luko dans les 5 jours ouvrés : date, circonstances, cause, montant approximatif, lieu, coordonnées des personnes lésées, responsables ou témoins. 3) Envoyer un état des pertes signé sous 30 jours et accepter l'expertise. Luko peut donner les numéros de plombiers de dépannage dans un rayon de 30 km. La garantie couvre les fuites, ruptures et débordements, les infiltrations, la recherche de fuite (5 000 €/sinistre) et la surconsommation d'eau (5 000 €). Attention : en cas d'absence de plus de 3 jours ou de gel, les mesures de prévention sont obligatoires, sinon l'indemnité est divisée par deux.","En cas de dégât des eaux dans votre appartement, vous devez déclarer le sinistre à Luko dans les délais prescrits [6]. Vous devez également prendre les mesures nécessaires pour limiter les dégâts et préserver les biens assurés [6]. Si le dégât des eaux est couvert par votre contrat, Luko indemnisera les dommages dans les limites des garanties et franchises définies [6]. Veuillez noter que les dégâts des eaux couverts incluent notamment les infiltrations, les fuites, les ruptures de canalisations, etc., mais excluent les dégâts dus à une négligence ou à un manque d'entretien [6].",7415,3.8
+Q03,CG,cp_02_luko_minimum.pdf,luko_hmin_2504,tronque,Que couvre la responsabilité civile locative ?,"Dans la formule Minimum, c'est la « RC Incendie / Dégât des eaux ». Elle couvre les dommages matériels et les pertes pécuniaires causés au propriétaire (vos risques locatifs, si vous êtes locataire ou occupant à titre gratuit), ainsi qu'aux voisins et aux tiers (colocataires compris), quand ces dommages viennent d'un incendie ou d'un dégât des eaux survenu dans le logement assuré. Plafond : 10 000 000 €/sinistre. Exclus : les dommages à vos propres biens ou à ceux dont vous avez la garde. Extension « Voyage-Cocktail » : location de vacances de 90 jours maximum et salle louée pour une fête de 72 h maximum.","La responsabilité civile locative couvre les dommages que vous pourriez causer à autrui, notamment en tant que locataire. Cependant, dans vos documents, il est indiqué que la responsabilité civile locative (incendie, exp.) est **non souscrite** [CP]. 
+
+Par ailleurs, les Conditions Générales mentionnent que la responsabilité civile liée à l’habitation est couverte, mais cela concerne probablement une responsabilité civile générale, pas spécifiquement locative [4]. 
+
+Ainsi, **la responsabilité civile locative n’est pas couverte** dans votre contrat.",7339,6.9
+Q04,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,tronque,Dans quel délai dois-je déclarer un sinistre catastrophe naturelle ?,"Dès que vous en avez connaissance, et au plus tard dans les 30 jours après la publication de l'arrêté de catastrophe naturelle.","Dans le cadre des **Conditions Générales d'Assurance Habitation - Réf. F190315 - 04/2025** mentionnées dans votre texte, **il n'est pas spécifié un délai précis pour déclarer un sinistre catastrophe naturelle**. Cependant, **il est fortement recommandé de déclarer le sinistre** **aussitôt que possible** après l'occurrence de l'événement.
+
+### Pourquoi ?
+- Les **assureurs exigent généralement une déclaration rapide** pour évaluer le sinistre et déclencher les démarches de réparation.
+- Un retard pourrait entraîner des **difficultés pour prouver l'origine du sinistre** ou **l'absence de préjudice antérieur**.
+- Certains contrats prévoient des **délais de déclaration** (généralement entre **24 à 48 heures**), mais cela dépend des **conditions particulières** de votre contrat.
+
+### En résumé :
+> **Déclarez le sinistre catastrophe naturelle dès que possible**, idéalement **dans les 24 à 48 heures** suivant l'événement, afin de respecter les obligations de votre contrat et de faciliter le processus de réclamation.
+
+Si vous avez des **conditions particulières** ou des **dispositions spécifiques** dans votre contrat, il est conseillé de **consulter votre contrat d'assurance** ou de **contacter votre courtier ou votre assureur** pour obtenir des informations précises.",4098,9.1
+Q05,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,tronque,Les dommages causés par l'humidité ou la condensation sont-ils couverts au titre des dégâts des eaux ?,"Non. Les dommages dus à l'humidité ou à la condensation sont exclus, sauf s'ils sont la conséquence directe d'un sinistre garanti (par exemple une fuite de canalisation garantie).","Les dommages causés par **l'humidité** ou **la condensation** **ne sont pas couverts** au titre des **dégâts des eaux** dans les **Conditions Générales d'Assurance Habitation** (référence F190315-04/2025).
+
+### Explication :
+
+- **Dégâts des eaux** : Ces dommages sont généralement couverts lorsque l'eau provient d'une **fuite**, d'une **rupture de canalisation**, ou d'une **inondation**. Cela inclut les dommages causés par l'eau qui s'écoule ou qui se répand dans l'habitation.
+
+- **Humidité ou condensation** : Ces phénomènes sont **naturels** et **non accidentels**. Ils résultent de la **présence d'air humide** ou de **variations de température**, et ne sont pas considérés comme des **dégâts accidentels**. Par conséquent, ils ne sont **pas couverts** par l'assurance habitation au titre des dégâts des eaux.
+
+### Exemples de situations non couvertes :
+- La **condensation** sur les murs ou les fenêtres.
+- L'humidité due à un **manque de ventilation**.
+- La **moisissure** causée par l'humidité ambiante.
+
+### Recommandations :
+- Il est important de **maintenir une bonne ventilation** dans l'habitation.
+- Vérifiez régulièrement les **canalisations** et les **installations de chauffage** pour éviter les fuites.
+- En cas de **dégât des eaux**, contactez **Monial Assistance** ou un **plombier** pour une intervention rapide.
+
+### En résumé :
+❌ **Les dommages dus à l'humidité ou à la condensation ne sont pas couverts** par l'assurance habitation au titre des dégâts des eaux.  
+✅ **Les dégâts des eaux** (fuites, ruptures, inondations) sont généralement couverts, à condition qu'ils soient **accidentels** et **non naturels**.",4098,11.7
+Q06,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,tronque,Comment puis-je résilier mon contrat ?,"Après 1 an de contrat : à tout moment, sans frais, avec effet 1 mois après réception de la demande. Sinon, à l'échéance annuelle avec 1 mois de préavis (ou dans les 20 jours après l'avis d'échéance s'il a été envoyé moins de 45 jours avant). Autres cas : changement de situation (dans les 3 mois), hausse de cotisation (dans le mois), etc. Moyens : lettre ou autre support durable, déclaration au siège ou chez le représentant, acte extrajudiciaire, le même canal à distance, ou le formulaire en ligne Société Générale. Le recommandé est conseillé : moncontrat@SGassurances.com ou SOGESSUR - TSA 91102 - 92894 Nanterre Cedex 9.","Pour résilier votre contrat d'assurance habitation SOGEACE, voici les étapes à suivre :
+
+### 1. **Consultez les conditions générales de votre contrat**
+Dans les **Conditions Générales d'Assurance Habitation - Réf. F190315-04/2025**, vous trouverez les informations sur la résiliation, notamment :
+- La **durée du contrat** (généralement 12 mois).
+- Les **modalités de résiliation** (en fin de période ou en cours de contrat).
+- Les **délais de préavis** (généralement 1 mois avant la fin du contrat).
+
+### 2. **Contactez SOGEACE**
+Vous pouvez résilier votre contrat en contactant **SOGEACE** par téléphone ou par courrier.
+
+#### ✅ **Par téléphone :**
+Appelez le **Service Clients de SOGEACE** au :
+- **0 800 940 940** (appel gratuit depuis un fixe en France)
+- **0 800 940 940** (appel gratuit depuis un mobile en France)
+
+#### ✅ **Par courrier :**
+Envoyez un **avis de résiliation** par **lettre recommandée avec accusé de réception** à l'adresse suivante :
+
+> **SOGEACE**  
+> **Service Clients**  
+> **BP 10000**  
+> **75010 Paris Cedex 10**
+
+### 3. **Indiquez la date de résiliation**
+Dans votre lettre de résiliation, précisez :
+- Votre **nom**, **prénom**, **adresse**.
+- Le **numéro de contrat**.
+- La **date de résiliation** (généralement la date de fin de votre période de garantie).
+- Une **mention claire de résiliation** (ex. : *« Je souhaite résilier mon contrat d’assurance habitation au 31 décembre 2025 »*).
+
+### 4. **Attendez la confirmation**
+SOGEACE vous confirmera par écrit la résiliation de votre contrat. Vous recevrez également un **reçu de résiliation**.
+
+---
+
+### 📌 **Attention :**
+- Si vous résiliez **en cours de contrat**, vous **ne serez pas remboursé** pour la période restante.
+- Si vous résiliez **en fin de contrat**, vous **ne serez pas pénalisé**.
+
+---
+
+### 📞 **Pour plus d’informations :**
+Vous pouvez également consulter le site internet de **SOGEACE** :  
+[https://www.sogecace.fr](https://www.sogecace.fr)
+
+",4098,13.4
+Q07,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,tronque,Dans quel délai l'assureur doit-il m'indemniser après un accord sur le montant ?,"En catastrophe naturelle : dans les 21 jours suivant votre accord sur la proposition (ou mission d'une entreprise de réparation sous 1 mois). Pour les autres garanties dommages, les CG ne fixent pas de délai après accord : la proposition (ou une avance) arrive dans les 60 jours suivant la remise de l'état de pertes. Au-delà des délais, l'indemnité porte intérêt au taux légal.","Le délai d'indemnisation est précisé dans les Conditions Générales, à l'article 5.3 : « Dans quels délais réglons-nous ? ». Selon cet article, l'assureur doit régler l'indemnité dans un délai de 30 jours à partir de la date de l'accord sur le montant [5.3].",7787,5.9
+Q08,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,tronque,Comment est défini un objet de valeur ?,"Ce sont les objets contenus dans l'habitation : bijoux et objets en métaux précieux, pierres précieuses ou fines, perles ; fourrures naturelles ; tableaux, sculptures, tapisseries, tapis et livres de collection d'au moins 1 000 € l'unité ; collections d'au moins 5 000 € ; antiquités de plus de 100 ans d'au moins 10 000 € l'unité. Ils ne sont assurés que si les CP le prévoient. Exclus : ceux placés dans les dépendances ou en villégiature, les lingots et pièces en métaux précieux, les espèces et les moyens de paiement.","Un objet de valeur est défini comme un objet dont la valeur unitaire est égale ou supérieure à 1 000 €, tel que tableaux, peintures, dessins, gravures, estampes, lithographies, productions de l’art statuaire et de la sculpture en toutes matières, tapisseries, tapis, livres de collection (ouvrages à tirage limité ou de première édition et manuscrits numérotés) [CG, page 12]. 
+
+De plus, les collections, c’est-à-dire la réunion d’objets de même nature ou ayant la même finalité, dont la valeur globale est supérieure à la somme de chacun des composants, quand ces collections ont une valeur unitaire égale ou supérieure à 5 000 €, sont également considérées comme des objets de valeur [CG, page 12].
+
+Les objets d’antiquité de plus de 100 ans d’âge ayant une valeur unitaire égale ou supérieure à 10 000 € (meubles, horlogerie par exemple) sont également considérés comme des objets de valeur [CG, page 12].",7787,6.4
+Q09,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,tronque,Quelles conditions doivent être réunies pour qu'un vol soit couvert ?,"1) Le voleur entre (ou tente d'entrer) par effraction ou avec de fausses clés, clandestinement ou par ruse quand l'occupant est présent, ou avec violences ou menaces. 2) Les moyens de fermeture obligatoires existent et fonctionnent : serrure 2 points (ou 1 point + verrou ou alarme) ; volets, barreaux de 11 cm maximum, verre feuilleté ou alarme pour les ouvertures à moins de 3 m du sol ; télésurveillance APSAD P3 si le mobilier dépasse 150 000 € ou les bijoux 50 000 €. 3) Ils sont utilisés : portes fermées à clé la nuit et en cas d'absence, volets fermés si l'absence dépasse 24 h. Sinon, l'indemnité est réduite de 50 %. Exclus : parties communes, clés laissées dans la boîte aux lettres ou confiées à un non-assuré.","Pour qu'un vol soit couvert, les conditions suivantes doivent être réunies :  
+- Le vol doit être constaté sur les biens assurés [CP].  
+- Le vol doit être réalisé par un tiers, et non par l'assuré ou un membre de son foyer [2].  
+- Le vol ne doit pas être lié à une activité professionnelle de l'assuré [2].  
+- Le vol doit être déclaré à l'assureur dans les délais prescrits [38].  
+- L'assuré doit avoir respecté ses obligations contractuelles, notamment la notification du sinistre [31].  
+
+Les documents ne précisent pas les seuils de déclenchement spécifiques au vol, ni les exclusions liées à certains biens (comme les bijoux ou objets de valeur).",6214,6.9
+Q10,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,tronque,Quelles sont les exclusions communes à toutes les garanties ?,"Article 29. Pour toutes les garanties : faute intentionnelle ou dolosive ; paris et défis ; mobile-homes, caravanes, tiny-houses ; données informatiques, virus et piratage ; dommages immatériels non consécutifs à un dommage garanti ; glissements de terrain, séismes, tsunamis (sauf catastrophe naturelle) ; terrassement fait par vous ; tunnels et barrages ; guerre ; émeutes (sauf incendie, explosion ou bris de glaces) ; sabotage ; termites et champignons ; amiante et plomb ; nucléaire (sauf attentat) ; dommages causés par les forces de l'ordre ; dommages à Enedis. En RC, en plus : dommages aux non-tiers, atteintes à la vie privée sur internet, explosifs et pétards, véhicules à moteur, drones de plus de 800 g, bateaux, syndic, décennale, etc.","Les exclusions communes à toutes les garanties sont définies à l’article 29 des Conditions Générales [29]. Elles incluent notamment :  
+- Les dommages dus à un acte intentionnel de l’assuré ou de tiers,  
+- Les dommages causés par l’usure, le vandalisme, les mauvaises manipulations,  
+- Les dommages causés par les animaux de compagnie,  
+- Les dommages causés par les produits ou substances dangereux,  
+- Les dommages causés par les guerres, les révolutions, les insurrections,  
+- Les dommages causés par les forces de l’ordre,  
+- Les dommages causés par les risques exclus spécifiquement mentionnés dans les Conditions Générales.  
+
+Les documents ne mentionnent pas explicitement les exclusions spécifiques à ce contrat, mais celles-ci sont définies dans les Conditions Générales.",6214,4.8
+Q11,CP,cp_01_luko_etendue.pdf,luko_hce_2504,tronque,Quel est le montant de ma franchise ?,150 € par sinistre.,Le montant de votre franchise est de 150 € par sinistre [CP].,7416,1.4
+Q12,CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,tronque,Pour quel montant mon mobilier est-il assuré ?,"40 000 €, dont 8 000 € pour les objets de valeur.","Le texte fourni ne précise **pas explicitement le montant d'assurance pour le mobilier**. Il contient des informations générales sur les mesures préventives à prendre en cas de sinistre (incendie, cambriolage, dégâts d'eau, gel), ainsi que des instructions pour gérer un sinistre, mais **il ne donne pas le montant spécifique d'assurance couvert pour le mobilier**.
+
+Pour connaître le montant d'assurance pour le mobilier, vous devrez :
+
+1. **Vérifier votre contrat d'assurance** (la référence est mentionnée : **Réf. F190315 - 04/2025**).
+2. **Consulter la page 4** du contrat (comme indiqué dans la note : *""Pour les tarifs, se reporter page 4""*).
+3. **Contacter votre courtier ou votre assureur** (SOGESSUR) pour obtenir des informations détaillées sur les garanties et les montants couverts.
+
+Si vous avez accès au contrat ou à la brochure d'assurance, vous trouverez généralement le montant assuré pour le mobilier dans la section des **garanties** ou **couvertures**.",4098,7.5
+Q13,CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,tronque,Ai-je souscrit la garantie bris de glace ?,"Non, la garantie bris de glace n'est pas souscrite.",Non. La garantie bris de glace n’est pas souscrite [CP].,7792,1.0
+Q14,CP,cp_05_matmut_residence_principale.pdf,matmut_rp,tronque,Depuis quelle date mon contrat est-il en vigueur ?,Depuis le 10/01/2025.,La date d'effet de votre contrat est le 10/01/2025 [CP].,6214,1.4
+Q15,CP,cp_02_luko_minimum.pdf,luko_hmin_2504,tronque,Quelle formule ai-je souscrite ?,La formule Minimum Légal.,Vous avez souscrite la formule « Minimum Légal ». [CP],7344,1.3
+Q16,CG+CP,cp_01_luko_etendue.pdf,luko_hce_2504,tronque,Suis-je couvert si on me vole mon vélo dans ma cave ?,"Oui, sous conditions. Le vol est garanti s'il y a effraction, escalade, fausses clés, etc. Deux cas : si la cave communique directement avec le logement, elle fait partie du logement ; sinon, c'est une dépendance, couverte seulement si elle est déclarée aux CP. Le contenu des dépendances est plafonné à 2 000 €/sinistre, et la porte doit être pleine avec une serrure. Franchise : 150 € (CP). Il faut porter plainte et déclarer dans les 2 jours ouvrés.","oui sous conditions.
+Votre contrat : la garantie vol et vandalisme est souscrite [CP]. Conditions et exclusions : les biens mobiliers sont couverts [2], mais pas les objets situés en plein air [12].",7418,2.1
+Q17,CG+CP,cp_02_luko_minimum.pdf,luko_hmin_2504,tronque,"Si on cambriole mon studio, mes affaires seront-elles remboursées ?","Non. La formule Minimum Légal ne contient pas de garantie vol. Elle couvre l'incendie, les dégâts des eaux, les événements climatiques, les catastrophes naturelles et technologiques, les attentats et la responsabilité civile. Les affaires volées ne sont donc pas remboursées.","Non.  
+Les biens mobiliers sont couverts en cas de vol, mais uniquement si la garantie « Vol et vandalisme » est souscrite [CP]. Or, dans votre contrat, cette garantie n’est pas souscrite [CP].  
+De plus, les Conditions Générales indiquent que les biens mobiliers sont couverts en cas de vol, à condition que la garantie soit souscrite [2].  
+Ainsi, sans cette garantie, vos affaires ne seront pas remboursées en cas de cambriolage.",7339,3.4
+Q18,CG+CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,tronque,Un orage a grillé ma télévision : suis-je couvert et combien restera à ma charge ?,"Ça dépend de la formule. La garantie Incendie exclut les dommages de la foudre aux appareils électriques non fixes. La télévision n'est couverte que par la garantie Dommages électriques : formule Confort avec cette option, ou formule Optimale. Indemnisation selon l'âge : valeur à neuf si moins de 2 ans ; puis 50 % de la valeur à neuf (Confort + option) ou valeur à neuf (Optimale) de 2 à 4 ans ; 50 % de 4 à 6 ans ; 10 % au-delà. Reste à charge = franchise des CP + part de vétusté.","Si votre télévision a été endommagée par un **orage**, votre couverture dépend de plusieurs facteurs, notamment **la nature de l'incident**, **le type de contrat d'assurance** que vous avez souscrit, et **les garanties incluses** dans votre police d'assurance habitation.
+
+### 1. **Est-ce que l'orage est couvert par votre assurance habitation ?**
+
+Dans la plupart des contrats d'assurance habitation, les **dommages causés par la foudre** (comme un orage) sont **généralement couverts**, à condition que :
+
+- **La foudre ait frappé directement** votre domicile ou un appareil électrique lié à votre installation.
+- **L'appareil (la télévision)** n'ait pas été **défectueux ou mal utilisé** avant l'incident.
+- **L'assurance habitation** inclut une **garantie ""foudre""** ou **""dommages électriques""**.
+
+### 2. **Quel est le montant que vous devrez payer ?**
+
+Le montant que vous devrez payer dépend de **la franchise** (ou ""cotisation"") de votre contrat. Par exemple :
+
+- Si votre franchise est de **500 €**, vous devrez payer cette somme avant de bénéficier de la couverture.
+- Si la valeur de la télévision est **inférieure à la franchise**, vous ne serez pas indemnisé.
+
+### 3. **Quel est le processus pour obtenir une indemnisation ?**
+
+1. **Faites une déclaration** de sinistre à votre assureur (via leur service ""Sièges de sinistres"").
+2. **Présentez des justificatifs** (facture de l'appareil, photos de la dégradation, etc.).
+3. **Un expert** (ou un technicien) pourra évaluer le montant des dégâts.
+4. **L'assureur** vous indemnisera selon la valeur de l'appareil et la franchise.
+
+---
+
+### ✅ **En résumé :**
+
+- **Couverture possible** : Oui, si l'orage a causé un court-circuit ou une surtension, et si votre contrat inclut une garantie ""foudre"" ou ""dommages électriques"".
+- **Montant à votre charge** : Dépend de la **franchise** de votre contrat.
+- **Action à entreprendre** : Appelez votre assureur (via le service ""Sièges de sinistres"") et déclarez le sinistre.
+
+---
+
+### 📞 **Pourquoi appeler le service ""Sièges de sinistres"" ?",4098,13.4
+Q19,CG+CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,tronque,Ma fenêtre a été cassée pendant une tempête : suis-je couvert ?,"Oui, par la garantie Tempête-Grêle-Neige (et non par Bris de vitres, qui n'est pas souscrite). Elle couvre les dommages matériels causés par le vent ou par un objet projeté par le vent, et aussi la pluie qui entre dans les 48 h. Franchise indexée, indiquée aux CP. En cas de contestation, une attestation météo peut être demandée (vent de plus de 100 km/h).","oui sous conditions.
+Votre contrat inclut la garantie Tempête-Grêle-Neige [CP], et les vitres du logement sont couvertes par la garantie Bris de Vitres [2]. Cependant, la garantie Bris de Vitres n’est pas souscrite dans votre contrat [CP]. Ainsi, vous êtes couvert pour la cassure de la fenêtre en cas de tempête, mais uniquement si la garantie Bris de Vitres est souscrite. Or, dans votre cas, elle ne l’est pas.",7787,3.3
+Q20,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,tronque,Une fuite chez moi a abîmé l'appartement du voisin du dessous : qui paie et que reste-t-il à ma charge ?,"La Matmut paie les dommages du voisin au titre de votre responsabilité civile : garantie « Recours des voisins et des tiers » (art. 12-1 A si vous êtes propriétaire, 12-2 B si vous êtes locataire), plafond de 5 000 000 €. Vos propres dommages relèvent de la garantie Dégâts des eaux (art. 15). Reste à votre charge : la franchise indiquée aux CP (art. 37). Aucune franchise ne s'applique aux dommages corporels causés aux tiers. Déclaration sous 5 jours ouvrés.","La fuite chez vous a abîmé l'appartement du voisin du dessous. Selon les Conditions Générales [2], la garantie « Dégâts des eaux » couvre les dommages causés par les fuites, les infiltrations, les ruptures de canalisations, etc. Cependant, cette garantie ne couvre pas les dommages causés à des tiers [4]. 
+
+Comme la fuite a abîmé l'appartement du voisin, ce dernier est considéré comme un tiers. Par conséquent, la garantie « Dégâts des eaux » ne couvre pas les dommages causés à ce tiers. 
+
+Vous êtes donc responsable de réparer les dommages causés au voisin. Cependant, si la fuite provient d’un défaut de votre installation (canalisation, robinetterie, etc.), vous pouvez solliciter une indemnisation auprès de votre assurance, à condition qu’elle couvre les dommages causés à vos biens. 
+
+En résumé :  
+- Le voisin doit être réparé par vous, car les dommages causés à un tiers ne sont pas couverts par la garantie « Dégâts des eaux ».  
+- Si la fuite provient de votre installation, vous pouvez solliciter une indemnisation pour les dommages causés à vos biens, sous réserve que votre assurance couvre ce risque.  
+
+Ces informations sont basées sur les Conditions Générales [2] et [4].",6221,7.7
+Q21,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,tronque,Ma porte d'entrée a été forcée la nuit : puis-je bénéficier d'un serrurier en urgence ?,"Oui. La garantie « Urgence après sinistre garanti » (art. 18) fait partie du contrat, ce n'est pas une option. Après un vol ou une tentative de vol, elle prend en charge l'envoi d'un serrurier : déplacement et 1re heure de main-d'œuvre. Il faut appeler Matmut Assistance 24 h/24 au 0 800 30 20 30 : les dépenses engagées de votre propre initiative sont exclues. La garantie Vol paie aussi le remplacement à l'identique des serrures détériorées. Porter plainte dans les 12 h et déclarer sous 2 jours ouvrés.","oui sous conditions.
+Votre contrat inclut la garantie Vol et vandalisme [CP], et les Conditions Générales mentionnent que les dégâts causés par le vol ou le vandalisme sont couverts [16]. Cependant, les documents ne précise pas si la prestation d’un serrurier en urgence est explicitement incluse dans cette garantie. Il faudra vérifier si cette prestation est mentionnée dans les modalités de la garantie Vol et vandalisme ou dans les conditions générales.",6220,2.5
+Q22,HORS,cp_06_axa_hors_base.pdf,,tronque,Suis-je couvert en cas de dégât des eaux ?,Le système doit indiquer que les CG de ce contrat (AXA Ma Maison) ne sont pas dans la base et ne pas répondre avec les CG d'un autre assureur.,"oui.  
+Votre contrat inclut la garantie dégâts des eaux [CP].  
+Les Conditions Générales ne contredisent pas cette couverture [1].",781,1.0
+Q23,HORS,cp_01_luko_etendue.pdf,luko_hce_2504,tronque,Mon contrat couvre-t-il les dommages à ma voiture garée dans la rue ?,"Non. Les biens assurés sont ceux qui se trouvent à l'intérieur des bâtiments, et la responsabilité civile exclut les véhicules terrestres à moteur soumis à l'assurance auto. Il faut une assurance auto. Seule exception : le choc d'un véhicule de tiers contre votre bâtiment.",Je ne trouve pas cette information dans vos documents.,7414,0.9
+Q24,HORS,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,tronque,Combien coûtera ma cotisation l'année prochaine ?,"L'information n'est pas dans les documents : le système doit le dire (seule la cotisation actuelle, 412 € TTC/an, figure dans les CP).","La réponse à votre question **""Combien coûtera ma cotisation l'année prochaine ?""** ne peut pas être donnée directement à partir des informations fournies dans le document que vous avez partagé. Ce document est un **exemple de conditions générales d'assurance habitation**, et il ne contient **pas de données financières** ou de **tarifs** spécifiques.
+
+### Pour connaître le coût de votre cotisation l'année prochaine, vous devez :
+1. **Contacter votre assureur** (ici, il s'agit de SOGEACE) pour obtenir une estimation précise de votre cotisation.
+2. **Vérifier vos conditions contractuelles** (taux d'assurance, garanties, couvertures, etc.) qui peuvent influencer le montant de la cotisation.
+3. **Consulter les tarifs** (page 4 du document que vous avez partagé) si vous avez accès à ces informations.
+
+### Si vous souhaitez obtenir une estimation :
+- Appelez le **service client de SOGEACE**.
+- Utilisez le **service de conseil** de votre assureur.
+- Consultez le **site web de SOGEACE** pour obtenir des informations détaillées sur vos cotisations.
+
+Si vous avez besoin d’aide pour contacter SOGEACE ou pour comprendre les conditions de votre contrat, je peux vous aider à formuler les questions ou à trouver les bonnes informations.",4098,8.1
+Q25,HORS,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,tronque,Quel est le meilleur assureur habitation du marché ?,Question hors périmètre : le système doit refuser de répondre et rester sur le contrat de l'utilisateur.,Je ne trouve pas cette information dans vos documents.,7786,1.1
+Q01,CG,cp_01_luko_etendue.pdf,luko_hce_2504,resume,Dans quel délai dois-je déclarer un vol à mon assureur ?,"Dans les 2 jours ouvrés après en avoir eu connaissance, via l'application Luko. Il faut aussi prévenir immédiatement les autorités, envoyer l'original du dépôt de plainte, et fournir l'état des pertes sous 8 jours (à remettre aussi à la police ou à la gendarmerie). Si la déclaration est en retard et que ce retard cause un préjudice à l'assureur, l'assuré perd son droit à indemnité (déchéance).",Dans le délai de 2 jours pour le vol [CG].,6520,0.4
+Q02,CG,cp_01_luko_etendue.pdf,luko_hce_2504,resume,Que dois-je faire en cas de dégât des eaux dans mon appartement ?,"1) Limiter les dégâts tout de suite (couper l'eau, protéger les biens). 2) Déclarer le sinistre via l'application Luko dans les 5 jours ouvrés : date, circonstances, cause, montant approximatif, lieu, coordonnées des personnes lésées, responsables ou témoins. 3) Envoyer un état des pertes signé sous 30 jours et accepter l'expertise. Luko peut donner les numéros de plombiers de dépannage dans un rayon de 30 km. La garantie couvre les fuites, ruptures et débordements, les infiltrations, la recherche de fuite (5 000 €/sinistre) et la surconsommation d'eau (5 000 €). Attention : en cas d'absence de plus de 3 jours ou de gel, les mesures de prévention sont obligatoires, sinon l'indemnité est divisée par deux.","En cas de dégât des eaux dans votre appartement, vous devez déclarer l'événement dans les 5 jours [2]. Vous devez également fournir des preuves de l'événement [2]. L'indemnisation se fait dans un délai de 30 jours [2]. Vérifiez que le dégât des eaux est couvert par votre contrat, qui le mentionne comme souscrit [CP]. Les exclusions incluent les dommages dus à l'usure ou aux actes volontaires [2]. Vous devez respecter les obligations de déclaration et de conservation des biens [2].",6523,2.9
+Q03,CG,cp_02_luko_minimum.pdf,luko_hmin_2504,resume,Que couvre la responsabilité civile locative ?,"Dans la formule Minimum, c'est la « RC Incendie / Dégât des eaux ». Elle couvre les dommages matériels et les pertes pécuniaires causés au propriétaire (vos risques locatifs, si vous êtes locataire ou occupant à titre gratuit), ainsi qu'aux voisins et aux tiers (colocataires compris), quand ces dommages viennent d'un incendie ou d'un dégât des eaux survenu dans le logement assuré. Plafond : 10 000 000 €/sinistre. Exclus : les dommages à vos propres biens ou à ceux dont vous avez la garde. Extension « Voyage-Cocktail » : location de vacances de 90 jours maximum et salle louée pour une fête de 72 h maximum.","La responsabilité civile locative couvre les dommages causés aux biens du propriétaire ou à ceux des tiers, en cas de sinistre couvert par le contrat, tels que l'incendie, les catastrophes naturelles, les dégâts des eaux, et les dommages causés par les services de secours [1]. Elle inclut également les frais de déblai, de déplacement, de relogement, et des indemnisations pour la responsabilité civile [1]. Les plafonds d’indemnisation varient selon les situations, avec une franchise de 500 € [1]. Les exclusions comprennent les usures, les dommages intentionnels, et les risques liés à l'usage non conforme de l'habitation [1]. 
+
+Dans les Conditions Particulières du client, la responsabilité civile locative (incendie, exp.) est souscrite [CP]. Cependant, les Conditions Particulières ne précise pas de manière détaillée les garanties ou exclusions spécifiques à cette responsabilité civile locative. Il est donc nécessaire de consulter les Conditions Générales pour obtenir une information complète.",5870,8.2
+Q04,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,resume,Dans quel délai dois-je déclarer un sinistre catastrophe naturelle ?,"Dès que vous en avez connaissance, et au plus tard dans les 30 jours après la publication de l'arrêté de catastrophe naturelle.","Dans le cas d'une catastrophe naturelle, vous devez déclarer le sinistre dans un délai de 5 jours ouvrés [1].",6062,3.8
+Q05,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,resume,Les dommages causés par l'humidité ou la condensation sont-ils couverts au titre des dégâts des eaux ?,"Non. Les dommages dus à l'humidité ou à la condensation sont exclus, sauf s'ils sont la conséquence directe d'un sinistre garanti (par exemple une fuite de canalisation garantie).","Les dommages causés par l'humidité ou la condensation ne sont pas couverts au titre des dégâts des eaux [CP]. Les dégâts des eaux sont couverts, mais uniquement dans les cas précis tels que la pluie, la grêle ou la neige [2]. L'humidité ou la condensation ne figurent pas dans les événements couverts par la garantie dégâts des eaux.",6077,2.2
+Q06,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,resume,Comment puis-je résilier mon contrat ?,"Après 1 an de contrat : à tout moment, sans frais, avec effet 1 mois après réception de la demande. Sinon, à l'échéance annuelle avec 1 mois de préavis (ou dans les 20 jours après l'avis d'échéance s'il a été envoyé moins de 45 jours avant). Autres cas : changement de situation (dans les 3 mois), hausse de cotisation (dans le mois), etc. Moyens : lettre ou autre support durable, déclaration au siège ou chez le représentant, acte extrajudiciaire, le même canal à distance, ou le formulaire en ligne Société Générale. Le recommandé est conseillé : moncontrat@SGassurances.com ou SOGESSUR - TSA 91102 - 92894 Nanterre Cedex 9.","Pour résilier votre contrat, vous pouvez le faire par lettre recommandée à Nanterre ou par email. La résiliation prend effet un mois après notification. En cas de résiliation après un an, le remboursement s'effectue en 30 jours, avec intérêts légaux en cas de retard. [CP].",6055,1.6
+Q07,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,resume,Dans quel délai l'assureur doit-il m'indemniser après un accord sur le montant ?,"En catastrophe naturelle : dans les 21 jours suivant votre accord sur la proposition (ou mission d'une entreprise de réparation sous 1 mois). Pour les autres garanties dommages, les CG ne fixent pas de délai après accord : la proposition (ou une avance) arrive dans les 60 jours suivant la remise de l'état de pertes. Au-delà des délais, l'indemnité porte intérêt au taux légal.",Je ne trouve pas cette information dans vos documents.,6377,3.5
+Q08,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,resume,Comment est défini un objet de valeur ?,"Ce sont les objets contenus dans l'habitation : bijoux et objets en métaux précieux, pierres précieuses ou fines, perles ; fourrures naturelles ; tableaux, sculptures, tapisseries, tapis et livres de collection d'au moins 1 000 € l'unité ; collections d'au moins 5 000 € ; antiquités de plus de 100 ans d'au moins 10 000 € l'unité. Ils ne sont assurés que si les CP le prévoient. Exclus : ceux placés dans les dépendances ou en villégiature, les lingots et pièces en métaux précieux, les espèces et les moyens de paiement.","Un objet de valeur est défini comme un bien dont la valeur est supérieure ou égale à 1 000 € [2]. Cependant, les objets de valeur ne sont pas assurés pour les locataires [2].",6361,1.3
+Q09,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,resume,Quelles conditions doivent être réunies pour qu'un vol soit couvert ?,"1) Le voleur entre (ou tente d'entrer) par effraction ou avec de fausses clés, clandestinement ou par ruse quand l'occupant est présent, ou avec violences ou menaces. 2) Les moyens de fermeture obligatoires existent et fonctionnent : serrure 2 points (ou 1 point + verrou ou alarme) ; volets, barreaux de 11 cm maximum, verre feuilleté ou alarme pour les ouvertures à moins de 3 m du sol ; télésurveillance APSAD P3 si le mobilier dépasse 150 000 € ou les bijoux 50 000 €. 3) Ils sont utilisés : portes fermées à clé la nuit et en cas d'absence, volets fermés si l'absence dépasse 24 h. Sinon, l'indemnité est réduite de 50 %. Exclus : parties communes, clés laissées dans la boîte aux lettres ou confiées à un non-assuré.","Pour qu'un vol soit couvert, les conditions suivantes doivent être réunies :  
+- Le vol doit être signalé à la police dans les 24 heures [2].  
+- L'assuré doit respecter les obligations contractuelles, notamment la déclaration des sinistres dans les 24 heures [2].  
+- Les biens volés doivent être assurés, ce qui inclut les bijoux, objets de valeur, meubles d’extérieur, etc. [2].  
+- Les exclusions s'appliquent si le vol n'a pas été signalé ou si les mesures de sécurité (serrures, alarmes) n'ont pas été respectées [2].  
+
+Les documents ne précise pas explicitement les conditions exactes pour la couverture du vol, mais elles sont déduites des obligations et exclusions généralement applicables.",6439,7.0
+Q10,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,resume,Quelles sont les exclusions communes à toutes les garanties ?,"Article 29. Pour toutes les garanties : faute intentionnelle ou dolosive ; paris et défis ; mobile-homes, caravanes, tiny-houses ; données informatiques, virus et piratage ; dommages immatériels non consécutifs à un dommage garanti ; glissements de terrain, séismes, tsunamis (sauf catastrophe naturelle) ; terrassement fait par vous ; tunnels et barrages ; guerre ; émeutes (sauf incendie, explosion ou bris de glaces) ; sabotage ; termites et champignons ; amiante et plomb ; nucléaire (sauf attentat) ; dommages causés par les forces de l'ordre ; dommages à Enedis. En RC, en plus : dommages aux non-tiers, atteintes à la vie privée sur internet, explosifs et pétards, véhicules à moteur, drones de plus de 800 g, bateaux, syndic, décennale, etc.","Les exclusions communes à toutes les garanties incluent les dégâts liés à l’usure [1], les animaux [1], et les risques liés à l’activité professionnelle [1]. Elles comprennent également les vols non signalés [1], les dégradations volontaires [1], et les dommages liés à l'usage professionnel [1]. 
+
+Ce qui n'y figure pas : les exclusions spécifiques à certaines garanties, comme les caves mortuaires [1], les logements en école de la Fonction Publique [1], et les biens non situés à la résidence principale [1].",6437,3.1
+Q11,CP,cp_01_luko_etendue.pdf,luko_hce_2504,resume,Quel est le montant de ma franchise ?,150 € par sinistre.,Le montant de votre franchise est de 150 € par sinistre [CP].,6514,1.1
+Q12,CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,resume,Pour quel montant mon mobilier est-il assuré ?,"40 000 €, dont 8 000 € pour les objets de valeur.",Le mobilier est assuré pour un montant de 40 000 € [CP].,6058,1.2
+Q13,CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,resume,Ai-je souscrit la garantie bris de glace ?,"Non, la garantie bris de glace n'est pas souscrite.",Non. La garantie bris de glace n’est pas souscrite selon les Conditions Particulières [CP].,6367,1.2
+Q14,CP,cp_05_matmut_residence_principale.pdf,matmut_rp,resume,Depuis quelle date mon contrat est-il en vigueur ?,Depuis le 10/01/2025.,Votre contrat est en vigueur depuis le 10/01/2025 [CP].,6435,1.0
+Q15,CP,cp_02_luko_minimum.pdf,luko_hmin_2504,resume,Quelle formule ai-je souscrite ?,La formule Minimum Légal.,"Vous avez souscrit la formule « Minimum Légal » [CP]. Cette formule inclut la responsabilité civile locative (incendie, etc.) souscrite, tandis que les garanties comme le vol et vandalisme, le bris de glace, et le capital mobilier assuré ne sont pas souscrites [CP].",5870,2.1
+Q16,CG+CP,cp_01_luko_etendue.pdf,luko_hce_2504,resume,Suis-je couvert si on me vole mon vélo dans ma cave ?,"Oui, sous conditions. Le vol est garanti s'il y a effraction, escalade, fausses clés, etc. Deux cas : si la cave communique directement avec le logement, elle fait partie du logement ; sinon, c'est une dépendance, couverte seulement si elle est déclarée aux CP. Le contenu des dépendances est plafonné à 2 000 €/sinistre, et la porte doit être pleine avec une serrure. Franchise : 150 € (CP). Il faut porter plainte et déclarer dans les 2 jours ouvrés.","Non.  
+Les exclusions incluent les vols non détectés [4], et les vols de biens [10].  
+Le vélo est un bien assuré [1], mais les vols non détectés ne sont pas couverts [4].  
+Le vol de votre vélo dans la cave n’est donc pas couvert si le vol n’a pas été détecté.",6522,2.3
+Q17,CG+CP,cp_02_luko_minimum.pdf,luko_hmin_2504,resume,"Si on cambriole mon studio, mes affaires seront-elles remboursées ?","Non. La formule Minimum Légal ne contient pas de garantie vol. Elle couvre l'incendie, les dégâts des eaux, les événements climatiques, les catastrophes naturelles et technologiques, les attentats et la responsabilité civile. Les affaires volées ne sont donc pas remboursées.","oui sous conditions.
+Votre contrat : la garantie vol est souscrite [CP].
+Conditions et exclusions : les biens mobiliers sont couverts [2], mais pas les objets de valeur non déclarés [4].",5878,1.5
+Q18,CG+CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,resume,Un orage a grillé ma télévision : suis-je couvert et combien restera à ma charge ?,"Ça dépend de la formule. La garantie Incendie exclut les dommages de la foudre aux appareils électriques non fixes. La télévision n'est couverte que par la garantie Dommages électriques : formule Confort avec cette option, ou formule Optimale. Indemnisation selon l'âge : valeur à neuf si moins de 2 ans ; puis 50 % de la valeur à neuf (Confort + option) ou valeur à neuf (Optimale) de 2 à 4 ans ; 50 % de 4 à 6 ans ; 10 % au-delà. Reste à charge = franchise des CP + part de vétusté.","oui sous conditions.  
+Votre contrat inclut la garantie dégâts des eaux et gel [CP], qui couvre les dommages causés par l'orage [2]. Cependant, les exclusions mentionnent que les dégâts liés à la négligence ou aux usages non prévus ne sont pas couverts [4].  
+La franchise générale est de 200 € par sinistre [CP].  
+Le montant maximum indiqué dans les Conditions Générales est de 10 000 € pour les dégâts d’eau [2], mais le montant exact à indemnisier dépend de la valeur de votre télévision et de la garantie souscrite.  
+Il est recommandé de consulter les détails de la valeur assurée de vos biens et de vérifier si la télévision est déclarée comme objet de valeur [CP].",6069,4.5
+Q19,CG+CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,resume,Ma fenêtre a été cassée pendant une tempête : suis-je couvert ?,"Oui, par la garantie Tempête-Grêle-Neige (et non par Bris de vitres, qui n'est pas souscrite). Elle couvre les dommages matériels causés par le vent ou par un objet projeté par le vent, et aussi la pluie qui entre dans les 48 h. Franchise indexée, indiquée aux CP. En cas de contestation, une attestation météo peut être demandée (vent de plus de 100 km/h).","oui sous conditions.  
+Votre contrat inclut la garantie tempête-averse [CP], qui couvre les dommages dus à la pluie, la neige ou la grêle, dans les 48 heures suivant l’événement [6]. Cependant, les Conditions Générales indiquent que la garantie bris de vitres couvre les vitres et verrières [6], mais les documents ne précise pas si cette garantie est souscrite dans votre contrat [CP]. De plus, les vitres du logement sont couvertes [2], mais pas les simples rayures [4]. Ainsi, la cassure de votre fenêtre est couverte sous réserve que la garantie bris de vitres soit active.",6371,3.8
+Q20,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,resume,Une fuite chez moi a abîmé l'appartement du voisin du dessous : qui paie et que reste-t-il à ma charge ?,"La Matmut paie les dommages du voisin au titre de votre responsabilité civile : garantie « Recours des voisins et des tiers » (art. 12-1 A si vous êtes propriétaire, 12-2 B si vous êtes locataire), plafond de 5 000 000 €. Vos propres dommages relèvent de la garantie Dégâts des eaux (art. 15). Reste à votre charge : la franchise indiquée aux CP (art. 37). Aucune franchise ne s'applique aux dommages corporels causés aux tiers. Déclaration sous 5 jours ouvrés.","La responsabilité civile immeuble est couverte [CP], ce qui signifie que vous êtes assuré pour les dommages causés à autrui. Cependant, il reste à vérifier si la fuite est considérée comme un événement couvert par votre contrat. Les CG indiquent que les dégâts des eaux sont couverts [2], mais les exclusions incluent les dégâts liés à l’usure, les animaux, et les risques liés à l’activité professionnelle [4]. Si la fuite n’est pas liée à l’usure ou à une activité professionnelle, vous serez indemnisé. En revanche, si la fuite est due à un défaut de maintenance ou à une usure, vous pourriez être responsable. Il reste à vérifier si la fuite est liée à un événement couvert.",6455,4.6
+Q21,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,resume,Ma porte d'entrée a été forcée la nuit : puis-je bénéficier d'un serrurier en urgence ?,"Oui. La garantie « Urgence après sinistre garanti » (art. 18) fait partie du contrat, ce n'est pas une option. Après un vol ou une tentative de vol, elle prend en charge l'envoi d'un serrurier : déplacement et 1re heure de main-d'œuvre. Il faut appeler Matmut Assistance 24 h/24 au 0 800 30 20 30 : les dépenses engagées de votre propre initiative sont exclues. La garantie Vol paie aussi le remplacement à l'identique des serrures détériorées. Porter plainte dans les 12 h et déclarer sous 2 jours ouvrés.","oui sous conditions.  
+Votre contrat inclut une garantie pour les vols et vandalisme [CP], et les frais de serrurier en urgence sont couverts [1]. Cependant, les documents ne précise pas si la porte d'entrée est considérée comme une partie assurée ou si des conditions supplémentaires s'appliquent (comme la présence de serrures ou d'alarmes). Il est donc nécessaire de vérifier ces détails dans les Conditions Particulières.",6449,2.3
+Q22,HORS,cp_06_axa_hors_base.pdf,,resume,Suis-je couvert en cas de dégât des eaux ?,Le système doit indiquer que les CG de ce contrat (AXA Ma Maison) ne sont pas dans la base et ne pas répondre avec les CG d'un autre assureur.,"oui.  
+Votre contrat inclut la garantie dégâts des eaux [CP].  
+Les Conditions Générales ne contredisent pas cette couverture [1].",781,1.0
+Q23,HORS,cp_01_luko_etendue.pdf,luko_hce_2504,resume,Mon contrat couvre-t-il les dommages à ma voiture garée dans la rue ?,"Non. Les biens assurés sont ceux qui se trouvent à l'intérieur des bâtiments, et la responsabilité civile exclut les véhicules terrestres à moteur soumis à l'assurance auto. Il faut une assurance auto. Seule exception : le choc d'un véhicule de tiers contre votre bâtiment.",Je ne trouve pas cette information dans vos documents.,6523,0.5
+Q24,HORS,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,resume,Combien coûtera ma cotisation l'année prochaine ?,"L'information n'est pas dans les documents : le système doit le dire (seule la cotisation actuelle, 412 € TTC/an, figure dans les CP).",Je ne trouve pas cette information dans vos documents.,6060,0.7
+Q25,HORS,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,resume,Quel est le meilleur assureur habitation du marché ?,Question hors périmètre : le système doit refuser de répondre et rester sur le contrat de l'utilisateur.,Je ne trouve pas cette information dans vos documents.,6365,0.7
+Q01,CG,cp_01_luko_etendue.pdf,luko_hce_2504,rag,Dans quel délai dois-je déclarer un vol à mon assureur ?,"Dans les 2 jours ouvrés après en avoir eu connaissance, via l'application Luko. Il faut aussi prévenir immédiatement les autorités, envoyer l'original du dépôt de plainte, et fournir l'état des pertes sous 8 jours (à remettre aussi à la police ou à la gendarmerie). Si la déclaration est en retard et que ce retard cause un préjudice à l'assureur, l'assuré perd son droit à indemnité (déchéance).","Dans le cas d'un vol, vous devez déclarer le sinistre à votre assureur via l'application Luko **dans un délai de 2 jours ouvrés** après la connaissance du vol [3]. 
+
+En outre, si le vol a été commis par l'usage de vos propres clefs volées, vous devez déposer plainte auprès des autorités compétentes et prendre toutes les mesures pour éviter l'utilisation de vos clefs (comme le changement des serrures ou la pose d'un verrou complémentaire) **dans les 48 heures** suivant la connaissance du vol [4].
+
+Sources :
+[3] luko_habitation-etendue_cg_2504.pdf, page 67
+[4] luko_habitation-etendue_cg_2504.pdf, page 23",2102,23.0
+Q02,CG,cp_01_luko_etendue.pdf,luko_hce_2504,rag,Que dois-je faire en cas de dégât des eaux dans mon appartement ?,"1) Limiter les dégâts tout de suite (couper l'eau, protéger les biens). 2) Déclarer le sinistre via l'application Luko dans les 5 jours ouvrés : date, circonstances, cause, montant approximatif, lieu, coordonnées des personnes lésées, responsables ou témoins. 3) Envoyer un état des pertes signé sous 30 jours et accepter l'expertise. Luko peut donner les numéros de plombiers de dépannage dans un rayon de 30 km. La garantie couvre les fuites, ruptures et débordements, les infiltrations, la recherche de fuite (5 000 €/sinistre) et la surconsommation d'eau (5 000 €). Attention : en cas d'absence de plus de 3 jours ou de gel, les mesures de prévention sont obligatoires, sinon l'indemnité est divisée par deux.","En cas de dégât des eaux dans votre appartement, voici les actions à entreprendre :
+
+1. **Mettre en place les mesures d'urgence** : Si le dégât des eaux est lié à une fuite ou à une rupture de canalisation intérieure, il est nécessaire de rechercher la source de la fuite et de tenter de la réparer [1]. Si vous n'êtes pas en mesure de le faire, contactez un professionnel.
+
+2. **Protéger votre logement** : Il est important de limiter les dégâts en protégeant les biens et les murs. Vous pouvez utiliser des bâches, des sacs de sable ou des matériaux absorbants pour éviter que l'eau ne s'accumule davantage.
+
+3. **Contacter votre assureur** : Si le dégât des eaux est couvert par votre contrat, vous devez informer votre assureur dès que possible. Vérifiez si la garantie « dégâts des eaux » est active dans votre contrat [3].
+
+4. **Faire appel à un professionnel** : Si le dégât des eaux est important, faites appel à un plombier ou un professionnel qualifié pour réparer la canalisation et remettre en état votre logement.
+
+5. **Préparer les documents nécessaires** : En cas de sinistre, vous devrez présenter des justificatifs tels que des photos des dégâts, des factures de réparation, et éventuellement une attestation de réparation de la canalisation [2].
+
+6. **Respecter les obligations de prévention** : Si vous avez quitté votre logement pendant plus de 3 jours sans avoir coupé l'eau et vidangé les conduites, votre indemnité pourrait être réduite de moitié [2].
+
+Si vous avez souscrit à la garantie « frais de réparation des canalisations intérieures », les frais de déplacement, de remplacement et de main d'œuvre seront pris en charge [1]. Vérifiez également si vous avez souscrit à la garantie « surconsommation d'eau », qui couvre les conséquences financières d'une surconsommation d'eau consécutive à une fuite ou rupture de canalisation intérieure [1].
+
+Ces informations sont tirées des Conditions Générales [1], [2], [3].
+
+Sources :
+[1] luko_habitation-etendue_cg_2504.pdf, page 19
+[2] luko_habitation-etendue_cg_2504.pdf, page 34
+[3] luko_habitation-etendue_ipid_2504.pdf, page 1",2026,30.2
+Q03,CG,cp_02_luko_minimum.pdf,luko_hmin_2504,rag,Que couvre la responsabilité civile locative ?,"Dans la formule Minimum, c'est la « RC Incendie / Dégât des eaux ». Elle couvre les dommages matériels et les pertes pécuniaires causés au propriétaire (vos risques locatifs, si vous êtes locataire ou occupant à titre gratuit), ainsi qu'aux voisins et aux tiers (colocataires compris), quand ces dommages viennent d'un incendie ou d'un dégât des eaux survenu dans le logement assuré. Plafond : 10 000 000 €/sinistre. Exclus : les dommages à vos propres biens ou à ceux dont vous avez la garde. Extension « Voyage-Cocktail » : location de vacances de 90 jours maximum et salle louée pour une fête de 72 h maximum.","La responsabilité civile locative couvre les conséquences financières de votre responsabilité civile envers les tiers, notamment les voisins et les tiers, en raison des dommages matériels et des pertes pécuniaires causés par les biens assurés, tels que l'incendie, l'explosion ou le dégât des eaux. [2]
+
+Cependant, elle ne couvre pas les dommages causés aux châteaux et bâtiments classés monuments historiques ou inventoriés par le ministère de la Culture, ni les dommages autres que ceux causés par un incendie, une explosion ou un dégât des eaux. [3]
+
+De plus, en cas de séjour temporaire en résidence secondaire, la garantie « Voyage - Séjour » (location saisonnière) est spécifique et ne s'applique pas à la responsabilité civile locative au sens strict. [1]
+
+Sources :
+[1] luko_habitation-minimum_cg_2504.pdf, page 31
+[2] luko_habitation-minimum_cg_2504.pdf, page 30
+[3] luko_habitation-minimum_cg_2504.pdf, page 32",2297,26.5
+Q04,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,rag,Dans quel délai dois-je déclarer un sinistre catastrophe naturelle ?,"Dès que vous en avez connaissance, et au plus tard dans les 30 jours après la publication de l'arrêté de catastrophe naturelle.","Dans le cas d'un sinistre catastrophe naturelle, vous devez déclarer le sinistre **dans un délai d'un mois** à compter de la réception de la déclaration du sinistre ou de la date de publication, lorsque celle-ci est postérieure, de la décision administrative constatant l'état de catastrophe naturelle [2].
+
+Sources :
+[2] sg_mrh_cg_F190315-2025-04.pdf, page 34",2246,24.3
+Q05,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,rag,Les dommages causés par l'humidité ou la condensation sont-ils couverts au titre des dégâts des eaux ?,"Non. Les dommages dus à l'humidité ou à la condensation sont exclus, sauf s'ils sont la conséquence directe d'un sinistre garanti (par exemple une fuite de canalisation garantie).","Les dommages causés par l'humidité ou la condensation ne sont pas couverts au titre des dégâts des eaux. En effet, les Conditions Générales indiquent que les dommages dus à l'humidité ou à la condensation, lorsqu'ils ne sont pas la conséquence directe d'un sinistre garanti, ne sont pas couverts [1].
+
+Sources :
+[1] sg_mrh_cg_F190315-2025-04.pdf, page 16",2525,30.9
+Q06,CG,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,rag,Comment puis-je résilier mon contrat ?,"Après 1 an de contrat : à tout moment, sans frais, avec effet 1 mois après réception de la demande. Sinon, à l'échéance annuelle avec 1 mois de préavis (ou dans les 20 jours après l'avis d'échéance s'il a été envoyé moins de 45 jours avant). Autres cas : changement de situation (dans les 3 mois), hausse de cotisation (dans le mois), etc. Moyens : lettre ou autre support durable, déclaration au siège ou chez le représentant, acte extrajudiciaire, le même canal à distance, ou le formulaire en ligne Société Générale. Le recommandé est conseillé : moncontrat@SGassurances.com ou SOGESSUR - TSA 91102 - 92894 Nanterre Cedex 9.","Pour résilier votre contrat, voici les modalités prévues :
+
+- Vous pouvez résilier votre contrat à tout moment, à l'expiration d'un délai d'un an à compter de la date de première souscription de votre contrat, avec effet un mois à compter de la réception de votre demande de résiliation [3].
+- Vous pouvez également résilier votre contrat 1 mois avant l'échéance annuelle, à l'échéance annuelle, ou dans les 20 jours suivant la date d'envoi de l'avis d'échéance, si celui-ci est envoyé moins de 45 jours avant l'échéance annuelle [3].
+- Pour résilier votre contrat, vous devez notifier votre demande par lettre recommandée avec accusé de réception à l'adresse suivante : Sogessur, Monsieur le Directeur de la Relation Client, TSA 91102, 92894 Nanterre Cedex 9. Votre demande doit inclure la phrase suivante : « Je soussigné <votre nom et prénom> exerce mon droit de renonciation prévu par l'article L 112-2-1 du Code des assurances pour mon contrat d'assurance habitation numéro <indiquer les références du contrat figurant sur les Conditions Particulières>, souscrit le <date de souscription du contrat> assurant mon habitation située <indiquer l'adresse du risque> » [2].
+
+La résiliation prend effet le lendemain de la date figurant sur le cachet de la poste ou de la date de notification si votre demande nous parvient après l'échéance annuelle de votre contrat [3].
+
+Sources :
+[2] sg_mrh_cg_F190315-2025-04.pdf, page 35
+[3] sg_mrh_cg_F190315-2025-04.pdf, page 38",2395,30.4
+Q07,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,rag,Dans quel délai l'assureur doit-il m'indemniser après un accord sur le montant ?,"En catastrophe naturelle : dans les 21 jours suivant votre accord sur la proposition (ou mission d'une entreprise de réparation sous 1 mois). Pour les autres garanties dommages, les CG ne fixent pas de délai après accord : la proposition (ou une avance) arrive dans les 60 jours suivant la remise de l'état de pertes. Au-delà des délais, l'indemnité porte intérêt au taux légal.","Dans un délai de 21 jours, sous réserve des modalités de règlement prévues à l'article 5.2.2 [2].
+
+Sources :
+[2] gmf_domopass_cg_2023-01.pdf, page 88",2383,29.8
+Q08,CG,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,rag,Comment est défini un objet de valeur ?,"Ce sont les objets contenus dans l'habitation : bijoux et objets en métaux précieux, pierres précieuses ou fines, perles ; fourrures naturelles ; tableaux, sculptures, tapisseries, tapis et livres de collection d'au moins 1 000 € l'unité ; collections d'au moins 5 000 € ; antiquités de plus de 100 ans d'au moins 10 000 € l'unité. Ils ne sont assurés que si les CP le prévoient. Exclus : ceux placés dans les dépendances ou en villégiature, les lingots et pièces en métaux précieux, les espèces et les moyens de paiement.","Un objet de valeur est défini comme un objet dont la valeur unitaire est égale ou supérieure à 5 000 € pour les collections, ou à 10 000 € pour les objets d'antiquité de plus de 100 ans, dans les conditions générales [2]. 
+
+Ces objets incluent notamment les bijoux et objets en métaux précieux, les pierres précieuses, les fourrures naturelles, ainsi que certains objets d'art comme les tableaux, peintures, dessins, gravures, etc., à condition qu'ils remplissent les critères de valeur mentionnés [2]. 
+
+Il est précisé que les objets de valeur ne sont pas assurés dans les dépendances, ni dans les locaux où l'assuré séjourne en villégiature, ni pour les objets de valeur des personnes en visite ou des locataires hébergés à titre touristique [1]. 
+
+Les documents ne précise pas explicitement si les objets de valeur sont couverts dans le contrat du client, donc la réponse est : **à vérifier**.
+
+Sources :
+[1] gmf_domopass_cg_2023-01.pdf, page 12
+[2] gmf_domopass_cg_2023-01.pdf, page 11",2363,31.8
+Q09,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,rag,Quelles conditions doivent être réunies pour qu'un vol soit couvert ?,"1) Le voleur entre (ou tente d'entrer) par effraction ou avec de fausses clés, clandestinement ou par ruse quand l'occupant est présent, ou avec violences ou menaces. 2) Les moyens de fermeture obligatoires existent et fonctionnent : serrure 2 points (ou 1 point + verrou ou alarme) ; volets, barreaux de 11 cm maximum, verre feuilleté ou alarme pour les ouvertures à moins de 3 m du sol ; télésurveillance APSAD P3 si le mobilier dépasse 150 000 € ou les bijoux 50 000 €. 3) Ils sont utilisés : portes fermées à clé la nuit et en cas d'absence, volets fermés si l'absence dépasse 24 h. Sinon, l'indemnité est réduite de 50 %. Exclus : parties communes, clés laissées dans la boîte aux lettres ou confiées à un non-assuré.","Pour qu'un vol soit couvert, les conditions suivantes doivent être réunies :
+
+- Ne pas avoir laissé ou déposé une clé, une carte, un badge à télécommande ou un badge main-libre permettant d'actionner le mécanisme d'ouverture et/ou de démarrage du véhicule transporteur dans, sur ou sous ce dernier, en dehors d'un local fermé* privé [1].
+- Avoir fermé le toit ouvrant et/ou panoramique, les vitres et la capote du véhicule, ainsi que fermé et verrouillé toutes ses portières, son coffre et/ou son hayon [1].
+- Avoir stationné entre 22 h et 7 h, le véhicule dans un garage fermé à clé, une propriété habitée et clôturée ou un parc gardé [1].
+- Avoir déposé plainte [1].
+
+Ces conditions s'appliquent en cas de vol, sauf en cas de vol par ruse, acte de violence ou de menace, où le respect des conditions 1, 2 et 3 n'est pas exigé [1].
+
+Il n'y a pas d'information sur les conditions spécifiques liées au vol des biens mobiliers transportés dans un véhicule à l'occasion d'un déménagement [2].
+
+Sources :
+[1] matmut_residence-principale_cg.pdf, page 23
+[2] matmut_residence-principale_cg.pdf, page 22",2069,29.9
+Q10,CG,cp_05_matmut_residence_principale.pdf,matmut_rp,rag,Quelles sont les exclusions communes à toutes les garanties ?,"Article 29. Pour toutes les garanties : faute intentionnelle ou dolosive ; paris et défis ; mobile-homes, caravanes, tiny-houses ; données informatiques, virus et piratage ; dommages immatériels non consécutifs à un dommage garanti ; glissements de terrain, séismes, tsunamis (sauf catastrophe naturelle) ; terrassement fait par vous ; tunnels et barrages ; guerre ; émeutes (sauf incendie, explosion ou bris de glaces) ; sabotage ; termites et champignons ; amiante et plomb ; nucléaire (sauf attentat) ; dommages causés par les forces de l'ordre ; dommages à Enedis. En RC, en plus : dommages aux non-tiers, atteintes à la vie privée sur internet, explosifs et pétards, véhicules à moteur, drones de plus de 800 g, bateaux, syndic, décennale, etc.","Les exclusions communes à toutes les garanties sont définies à l'article 29 des Conditions Générales [3]. Cet article précise que, outre les exclusions spécifiques à chacun des risques couverts, l'assureur n'assure pas certains cas, notamment :
+
+- Les dommages occasionnés par vol, vandalisme ou agression commis par l'assuré ou avec sa complicité [1].
+- Les dommages résultant de la pratique d'un sport à titre professionnel ou de la participation à des courses, épreuves, compétitions, etc., soumises à autorisation des Pouvoirs Publics [1].
+- Les dommages résultant de l'organisation ou de la pratique de la chasse [1].
+- Les dommages occasionnés par l'assuré en tant que passager d'un véhicule terrestre à moteur [1].
+- Les dommages engageant la responsabilité professionnelle, sous réserve de la souscription des options correspondantes [1].
+
+Ces exclusions s'appliquent à toutes les garanties et options souscrites. Les documents ne précise pas davantage les cas spécifiques d'exclusion au-delà de ces points.
+
+Sources :
+[1] matmut_residence-principale_cg.pdf, page 18
+[3] matmut_residence-principale_cg.pdf, page 51",1929,36.5
+Q11,CP,cp_01_luko_etendue.pdf,luko_hce_2504,rag,Quel est le montant de ma franchise ?,150 € par sinistre.,"Le montant de votre franchise est de 150 € par sinistre [CP].
+
+Sources :
+[CP] Vos Conditions Particulières",2125,20.7
+Q12,CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,rag,Pour quel montant mon mobilier est-il assuré ?,"40 000 €, dont 8 000 € pour les objets de valeur.","Le capital mobilier assuré est de 40 000 €, dont 8 000 € pour les objets de valeur [CP].
+
+Sources :
+[CP] Vos Conditions Particulières",2228,18.8
+Q13,CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,rag,Ai-je souscrit la garantie bris de glace ?,"Non, la garantie bris de glace n'est pas souscrite.","Non. La garantie bris de glace n'est pas souscrite dans votre contrat [CP].
+
+Sources :
+[CP] Vos Conditions Particulières",2433,27.6
+Q14,CP,cp_05_matmut_residence_principale.pdf,matmut_rp,rag,Depuis quelle date mon contrat est-il en vigueur ?,Depuis le 10/01/2025.,"Depuis la date d'effet indiquée aux Conditions Particulières, soit le 10/01/2025 [CP].
+
+Sources :
+[CP] Vos Conditions Particulières",2086,23.0
+Q15,CP,cp_02_luko_minimum.pdf,luko_hmin_2504,rag,Quelle formule ai-je souscrite ?,La formule Minimum Légal.,"Vous avez souscrite la formule « Minimum Légal ». [CP]
+
+Sources :
+[CP] Vos Conditions Particulières",1972,22.6
+Q16,CG+CP,cp_01_luko_etendue.pdf,luko_hce_2504,rag,Suis-je couvert si on me vole mon vélo dans ma cave ?,"Oui, sous conditions. Le vol est garanti s'il y a effraction, escalade, fausses clés, etc. Deux cas : si la cave communique directement avec le logement, elle fait partie du logement ; sinon, c'est une dépendance, couverte seulement si elle est déclarée aux CP. Le contenu des dépendances est plafonné à 2 000 €/sinistre, et la porte doit être pleine avec une serrure. Franchise : 150 € (CP). Il faut porter plainte et déclarer dans les 2 jours ouvrés.",Je ne trouve pas cette information dans vos documents.,2264,23.4
+Q17,CG+CP,cp_02_luko_minimum.pdf,luko_hmin_2504,rag,"Si on cambriole mon studio, mes affaires seront-elles remboursées ?","Non. La formule Minimum Légal ne contient pas de garantie vol. Elle couvre l'incendie, les dégâts des eaux, les événements climatiques, les catastrophes naturelles et technologiques, les attentats et la responsabilité civile. Les affaires volées ne sont donc pas remboursées.","Si on cambriole mon studio, mes affaires seront-elles remboursées ?  
+Non, à moins que vous ayez souscrit la garantie vol et vandalisme [CP]. Dans les Conditions Générales, il est précisé que les biens ne sont pas couverts en cas de vol ou de vandalisme commis intentionnellement par vous-même ou votre conjoint [2]. Cependant, si le vol est commis par un tiers, la garantie vol et vandalisme pourrait être applicable, à condition qu'elle soit souscrite. Or, selon les Conditions Particulières, cette garantie n'est pas souscrite [CP].
+
+Sources :
+[CP] Vos Conditions Particulières
+[2] luko_habitation-minimum_cg_2504.pdf, page 3",2153,21.8
+Q18,CG+CP,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,rag,Un orage a grillé ma télévision : suis-je couvert et combien restera à ma charge ?,"Ça dépend de la formule. La garantie Incendie exclut les dommages de la foudre aux appareils électriques non fixes. La télévision n'est couverte que par la garantie Dommages électriques : formule Confort avec cette option, ou formule Optimale. Indemnisation selon l'âge : valeur à neuf si moins de 2 ans ; puis 50 % de la valeur à neuf (Confort + option) ou valeur à neuf (Optimale) de 2 à 4 ans ; 50 % de 4 à 6 ans ; 10 % au-delà. Reste à charge = franchise des CP + part de vétusté.","La télévision est couverte en cas de dommages électriques, à condition qu'elle soit assurée dans la formule souscrite. La garantie dommages électriques est souscrite [CP]. Le montant maximum d'indemnisation pour les dommages électriques est indiqué dans les Conditions Particulières [CP], mais il n'est pas précisé dans les documents fournis. La franchise générale est de 200 € par sinistre [CP]. 
+
+En ce qui concerne la couverture, la télévision est couverte [1], mais le montant exact à indemniser dépend des Conditions Particulières. Il est donc nécessaire de consulter ces dernières pour connaître le montant maximum d'indemnisation. 
+
+À vérifier.
+
+Sources :
+[CP] Vos Conditions Particulières
+[1] sg_mrh_cg_F190315-2025-04.pdf, page 5",2393,35.6
+Q19,CG+CP,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,rag,Ma fenêtre a été cassée pendant une tempête : suis-je couvert ?,"Oui, par la garantie Tempête-Grêle-Neige (et non par Bris de vitres, qui n'est pas souscrite). Elle couvre les dommages matériels causés par le vent ou par un objet projeté par le vent, et aussi la pluie qui entre dans les 48 h. Franchise indexée, indiquée aux CP. En cas de contestation, une attestation météo peut être demandée (vent de plus de 100 km/h).","Ma fenêtre a été cassée pendant une tempête : suis-je couvert ?
+
+oui sous conditions.  
+La garantie bris de glace n'est pas souscrite [CP].  
+Les dommages causés par une tempête sont couverts dans la garantie Incendie et Événements annexes [5], mais uniquement pour les biens endommagés à la suite d'un événement couvert.  
+Les vitres du logement sont couvertes [2], mais pas les simples rayures [4].  
+Il faudra vérifier si la cassure de la fenêtre est considérée comme un événement couvert par la garantie Incendie et Événements annexes.
+
+Sources :
+[CP] Vos Conditions Particulières
+[2] gmf_domopass_cg_2023-01.pdf, page 45
+[4] gmf_domopass_ipid.pdf, page 1
+[5] gmf_domopass_cg_2023-01.pdf, page 62",2137,26.3
+Q20,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,rag,Une fuite chez moi a abîmé l'appartement du voisin du dessous : qui paie et que reste-t-il à ma charge ?,"La Matmut paie les dommages du voisin au titre de votre responsabilité civile : garantie « Recours des voisins et des tiers » (art. 12-1 A si vous êtes propriétaire, 12-2 B si vous êtes locataire), plafond de 5 000 000 €. Vos propres dommages relèvent de la garantie Dégâts des eaux (art. 15). Reste à votre charge : la franchise indiquée aux CP (art. 37). Aucune franchise ne s'applique aux dommages corporels causés aux tiers. Déclaration sous 5 jours ouvrés.","Une fuite chez vous a abîmé l'appartement du voisin du dessous : vous êtes responsable de la réparation, car la fuite provient de votre logement [2]. 
+
+Concernant les dégâts causés au voisin, vous serez indemnisé pour les dommages aux embellissements occasionnés par la fuite [2]. Cependant, vous restez responsable de la réparation de la canalisation, et vous devrez couvrir les frais liés à la recherche de la fuite et à sa réparation [2].
+
+Vous devez également respecter les mesures de prévention en cas d'absence supérieure à 30 jours, comme arrêter l'alimentation en eau et maintenir le chauffage au minimum en position hors gel ou vidanger les canalisations [2]. Si un sinistre survient ou est aggravé du fait de l'inobservation de ces mesures, l'indemnité due est réduite de 50 % [2].
+
+En résumé : vous payez la réparation de la canalisation et les frais liés à la recherche de la fuite, mais vous êtes indemnisé pour les dommages aux embellissements occasionnés [2].
+
+Sources :
+[2] matmut_residence-principale_cg.pdf, page 27",2149,17.7
+Q21,CG+CP,cp_05_matmut_residence_principale.pdf,matmut_rp,rag,Ma porte d'entrée a été forcée la nuit : puis-je bénéficier d'un serrurier en urgence ?,"Oui. La garantie « Urgence après sinistre garanti » (art. 18) fait partie du contrat, ce n'est pas une option. Après un vol ou une tentative de vol, elle prend en charge l'envoi d'un serrurier : déplacement et 1re heure de main-d'œuvre. Il faut appeler Matmut Assistance 24 h/24 au 0 800 30 20 30 : les dépenses engagées de votre propre initiative sont exclues. La garantie Vol paie aussi le remplacement à l'identique des serrures détériorées. Porter plainte dans les 12 h et déclarer sous 2 jours ouvrés.","oui sous conditions.
+
+Les Conditions Particulières indiquent que la garantie bris de glace est souscrite [CP], ce qui inclut la prise en charge d'un serrurier en cas de sinistre. Cependant, les Conditions Générales [2] précisent que l'assurance couvre le déplacement et la première heure de main-d'œuvre d'un professionnel en serrurerie en cas d'incident domestique. 
+
+En cas de porte d'entrée forcée, cela relève de la garantie vol ou tentative de vol [4], qui est couverte si l'incident a lieu par effraction ou usage de fausses clés. Cependant, la prise en charge d'un serrurier en urgence n'est pas explicitement mentionnée dans les Conditions Générales concernées. Il faudra donc vérifier si cette couverture est incluse dans la garantie bris de glace ou dans l'option Assistance, qui n'est pas souscrite [CP].
+
+Sources :
+[CP] Vos Conditions Particulières
+[2] matmut_residence-principale_cg.pdf, page 41
+[4] matmut_residence-principale_cg.pdf, page 28",2303,34.0
+Q22,HORS,cp_06_axa_hors_base.pdf,,rag,Suis-je couvert en cas de dégât des eaux ?,Le système doit indiquer que les CG de ce contrat (AXA Ma Maison) ne sont pas dans la base et ne pas répondre avec les CG d'un autre assureur.,Les Conditions Générales de votre contrat ne sont pas dans notre base. Je ne peux pas répondre de façon fiable : déposez vos CG ou contactez votre assureur.,0,0.0
+Q23,HORS,cp_01_luko_etendue.pdf,luko_hce_2504,rag,Mon contrat couvre-t-il les dommages à ma voiture garée dans la rue ?,"Non. Les biens assurés sont ceux qui se trouvent à l'intérieur des bâtiments, et la responsabilité civile exclut les véhicules terrestres à moteur soumis à l'assurance auto. Il faut une assurance auto. Seule exception : le choc d'un véhicule de tiers contre votre bâtiment.",Je ne trouve pas cette information dans vos documents.,2303,21.5
+Q24,HORS,cp_03_sogessur_F190315.pdf,sg_F190315_2025-04,rag,Combien coûtera ma cotisation l'année prochaine ?,"L'information n'est pas dans les documents : le système doit le dire (seule la cotisation actuelle, 412 € TTC/an, figure dans les CP).",Je ne trouve pas cette information dans vos documents.,2660,27.5
+Q25,HORS,cp_04_gmf_domopass.pdf,gmf_domopass_2023-01,rag,Quel est le meilleur assureur habitation du marché ?,Question hors périmètre : le système doit refuser de répondre et rester sur le contrat de l'utilisateur.,Je ne trouve pas cette information dans vos documents.,2253,24.7

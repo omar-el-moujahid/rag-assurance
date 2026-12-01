@@ -19,12 +19,6 @@ from src.retrieval.retrieval import ouvrir_store, rechercher
 
 from langchain_core.tracers.langchain import wait_for_all_tracers
 
-store = ouvrir_store()
-texte_cp, fiche, contrat_id = analyser_cp(DOSSIER_CP / "cp_01_luko_etendue.pdf")
-question = "Suis-je couvert si on me vole mon vélo dans ma cave ?"
-passages = rechercher(store, question, contrat_id)
-# print(contrat_id, "|", len(passages), "passages")
-
 llm_gen = ChatOllama(model=GEN_MODEL, temperature=0, num_ctx=8192, num_predict=600, reasoning=False)
 
 
@@ -51,20 +45,21 @@ def ajouter_sources(texte_reponse, passages):
         else:
             lignes.append(f"[{n}] ⚠️ citation inexistante")
     return texte_reponse + ("\n\nSources :\n" + "\n".join(lignes) if lignes else "")
+def generer(question, texte_cp, passages):
+    """Prompt + LLM + sources, à partir de passages déjà retrouvés."""
+    prompt = PROMPT.format(cp=texte_cp, passages=formater_passages(passages), question=question)
+    texte = llm_gen.invoke(prompt, config={"callbacks": callbacks()}).content
+    return ajouter_sources(texte, passages)
+
 
 @tracer("repondre")
 def repondre(store, question, texte_cp, contrat_id):
-    """Stratégie stricte -> recherche filtrée -> prompt -> LLM -> sources ajoutées par le code."""
-    if contrat_id is None:                                   # pas de contrat : ni recherche ni LLM
+    """Pipeline simple : stratégie stricte -> recherche -> génération."""
+    if contrat_id is None:
         return {"reponse": MESSAGE_HORS_BASE, "passages": [], "temps": 0.0}
-
     debut = time.time()
     passages = rechercher(store, question, contrat_id)
-    prompt = PROMPT.format(cp=texte_cp, passages=formater_passages(passages), question=question)
-    texte = llm_gen.invoke(prompt, config={"callbacks": callbacks()}).content
-    return {"reponse": ajouter_sources(texte, passages),
-            "passages": passages,
-            "temps": time.time() - debut}
+    return {"reponse": generer(question, texte_cp, passages), "passages": passages, "temps": time.time() - debut}
 
 # if __name__ == "__main__":
 #     fichier, question = Path(sys.argv[1]), sys.argv[2]

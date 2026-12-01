@@ -60,7 +60,8 @@ Conditions et exclusions : les vitres du logement sont couvertes [2], mais pas l
 # config.py
 import os
 
-TRACING = "langfuse"     # "langfuse", "langsmith" ou None
+TRACING = "langsmith"    # "langfuse", "langsmith" ou None
 os.environ["LANGSMITH_TRACING"] = "true" if TRACING == "langsmith" else "false"
+PIPELINE = "simple" 
 load_dotenv()  # charge le fichier .env dans les variables d'environnement
 LANGSMITH_API_KEY = os.getenv("LANGSMITH_API_KEY")
